@@ -1,0 +1,422 @@
+[
+ {
+  "id": "van-lang",
+  "quocGia": "VN",
+  "lop": 6,
+  "thoiGian": "Khoảng thế kỉ VII TCN",
+  "tieuDe": "Nhà nước Văn Lang",
+  "noiDung": [
+   "Ra đời ở lưu vực sông Hồng, sông Mã, sông Cả.",
+   "Đứng đầu là Hùng Vương, đóng đô ở Phong Châu (Phú Thọ).",
+   "Cư dân trồng lúa nước, đúc đồng; tiêu biểu là trống đồng Đông Sơn."
+  ],
+  "yNghia": "Nhà nước đầu tiên trong lịch sử Việt Nam.",
+  "cauHoi": [
+   {
+    "cauHoi": "Kinh đô nước Văn Lang ở đâu?",
+    "luaChon": [
+     "Phong Châu",
+     "Cổ Loa",
+     "Hoa Lư"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Cổ Loa là kinh đô nước Âu Lạc."
+   },
+   {
+    "cauHoi": "Hiện vật tiêu biểu của văn hoá Đông Sơn?",
+    "luaChon": [
+     "Bia Tiến sĩ",
+     "Trống đồng",
+     "Súng thần công"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Trống đồng phản ánh trình độ luyện kim."
+   }
+  ]
+ },
+ {
+  "id": "au-lac",
+  "quocGia": "VN",
+  "lop": 6,
+  "thoiGian": "Khoảng thế kỉ III TCN",
+  "tieuDe": "Nước Âu Lạc",
+  "noiDung": [
+   "Thục Phán lập nước, xưng An Dương Vương.",
+   "Xây thành Cổ Loa (Đông Anh, Hà Nội).",
+   "Năm 179 TCN, Âu Lạc bị Triệu Đà thôn tính."
+  ],
+  "yNghia": "Bài học về cảnh giác và đoàn kết.",
+  "cauHoi": [
+   {
+    "cauHoi": "Ai lập nước Âu Lạc?",
+    "luaChon": [
+     "Triệu Đà",
+     "Thục Phán",
+     "Lý Bí"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Thục Phán xưng là An Dương Vương."
+   },
+   {
+    "cauHoi": "Thành Cổ Loa nay thuộc đâu?",
+    "luaChon": [
+     "Ninh Bình",
+     "Thanh Hoá",
+     "Hà Nội"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Di tích ở huyện Đông Anh cũ."
+   }
+  ]
+ },
+ {
+  "id": "hai-ba-trung",
+  "quocGia": "VN",
+  "lop": 6,
+  "thoiGian": "Năm 40–43",
+  "tieuDe": "Khởi nghĩa Hai Bà Trưng",
+  "noiDung": [
+   "Trưng Trắc, Trưng Nhị nổi dậy ở Hát Môn chống nhà Đông Hán.",
+   "Giành lại nhiều thành, Trưng Trắc làm vua, đóng đô ở Mê Linh.",
+   "Năm 43, khởi nghĩa bị Mã Viện đàn áp."
+  ],
+  "yNghia": "Mở đầu truyền thống đấu tranh giành độc lập thời Bắc thuộc.",
+  "cauHoi": [
+   {
+    "cauHoi": "Khởi nghĩa Hai Bà Trưng bùng nổ năm nào?",
+    "luaChon": [
+     "248",
+     "542",
+     "40"
+    ],
+    "dapAn": 2,
+    "giaiThich": "248 là Bà Triệu, 542 là Lý Bí."
+   },
+   {
+    "cauHoi": "Hai Bà chống lại triều đại nào?",
+    "luaChon": [
+     "Đông Hán",
+     "Đường",
+     "Tống"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Tô Định là thái thú nhà Đông Hán."
+   }
+  ]
+ },
+ {
+  "id": "bach-dang-938",
+  "quocGia": "VN",
+  "lop": 6,
+  "thoiGian": "Năm 938",
+  "tieuDe": "Chiến thắng Bạch Đằng",
+  "noiDung": [
+   "Ngô Quyền cho đóng cọc gỗ đầu bịt sắt dưới lòng sông.",
+   "Nhử quân Nam Hán vào lúc triều lên, phản công khi triều rút.",
+   "Lưu Hoằng Tháo tử trận."
+  ],
+  "yNghia": "Chấm dứt thời Bắc thuộc, mở ra thời kì độc lập lâu dài.",
+  "cauHoi": [
+   {
+    "cauHoi": "Ai chỉ huy trận Bạch Đằng năm 938?",
+    "luaChon": [
+     "Ngô Quyền",
+     "Lê Hoàn",
+     "Trần Hưng Đạo"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Hai người còn lại đánh các trận về sau."
+   },
+   {
+    "cauHoi": "Quân ta phản công khi nào?",
+    "luaChon": [
+     "Khi triều lên",
+     "Khi triều rút",
+     "Khi trời tối"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Thuyền địch mắc vào bãi cọc khi nước rút."
+   }
+  ]
+ },
+ {
+  "id": "doi-do",
+  "quocGia": "VN",
+  "lop": 7,
+  "thoiGian": "Năm 1009–1010",
+  "tieuDe": "Nhà Lý và việc dời đô",
+  "noiDung": [
+   "Năm 1009, Lý Công Uẩn lên ngôi, lập nhà Lý.",
+   "Năm 1010, dời đô từ Hoa Lư ra Đại La, đổi tên là Thăng Long.",
+   "Chiếu dời đô nêu lí do chọn kinh đô mới."
+  ],
+  "yNghia": "Tạo điều kiện phát triển đất nước lâu dài.",
+  "cauHoi": [
+   {
+    "cauHoi": "Lý Công Uẩn dời đô năm nào?",
+    "luaChon": [
+     "968",
+     "1010",
+     "1054"
+    ],
+    "dapAn": 1,
+    "giaiThich": "968 Đinh Bộ Lĩnh lên ngôi; 1054 đặt quốc hiệu Đại Việt."
+   },
+   {
+    "cauHoi": "Tên mới của thành Đại La?",
+    "luaChon": [
+     "Đông Đô",
+     "Phú Xuân",
+     "Thăng Long"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Thăng Long nghĩa là rồng bay lên."
+   }
+  ]
+ },
+ {
+  "id": "chong-tong",
+  "quocGia": "VN",
+  "lop": 7,
+  "thoiGian": "Năm 1075–1077",
+  "tieuDe": "Kháng chiến chống Tống",
+  "noiDung": [
+   "Lý Thường Kiệt chủ động đánh sang đất Tống để chặn thế mạnh của giặc.",
+   "Lập phòng tuyến trên sông Như Nguyệt.",
+   "Kết thúc chiến tranh bằng đề nghị giảng hoà."
+  ],
+  "yNghia": "Bảo vệ vững chắc độc lập của Đại Việt.",
+  "cauHoi": [
+   {
+    "cauHoi": "Phòng tuyến chống Tống đặt trên sông nào?",
+    "luaChon": [
+     "Bạch Đằng",
+     "Gianh",
+     "Như Nguyệt"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Đó là một đoạn sông Cầu."
+   },
+   {
+    "cauHoi": "Ai chỉ huy cuộc kháng chiến?",
+    "luaChon": [
+     "Lý Thường Kiệt",
+     "Trần Quang Khải",
+     "Nguyễn Trãi"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Ông là danh tướng nhà Lý."
+   }
+  ]
+ },
+ {
+  "id": "mong-nguyen",
+  "quocGia": "VN",
+  "lop": 7,
+  "thoiGian": "1258, 1285, 1287–1288",
+  "tieuDe": "Ba lần chống Mông – Nguyên",
+  "noiDung": [
+   "Nhà Trần thực hiện kế vườn không nhà trống.",
+   "Trần Quốc Tuấn là Quốc công tiết chế trong hai lần sau.",
+   "Năm 1288, đại thắng trên sông Bạch Đằng."
+  ],
+  "yNghia": "Đập tan ý đồ xâm lược của đế quốc Mông – Nguyên.",
+  "cauHoi": [
+   {
+    "cauHoi": "Trận quyết định năm 1288 diễn ra ở đâu?",
+    "luaChon": [
+     "Sông Bạch Đằng",
+     "Chi Lăng",
+     "Đống Đa"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Chi Lăng gắn với năm 1427."
+   },
+   {
+    "cauHoi": "Kế sách nổi bật của nhà Trần?",
+    "luaChon": [
+     "Đánh nhanh thắng nhanh",
+     "Vườn không nhà trống",
+     "Cầu viện bên ngoài"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Làm địch thiếu lương thực."
+   }
+  ]
+ },
+ {
+  "id": "lam-son",
+  "quocGia": "VN",
+  "lop": 7,
+  "thoiGian": "Năm 1418–1427",
+  "tieuDe": "Khởi nghĩa Lam Sơn",
+  "noiDung": [
+   "Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn (Thanh Hoá).",
+   "Nguyễn Trãi góp nhiều kế sách.",
+   "Thắng lớn ở Tốt Động – Chúc Động và Chi Lăng – Xương Giang."
+  ],
+  "yNghia": "Chấm dứt ách đô hộ của nhà Minh, mở ra nhà Lê sơ.",
+  "cauHoi": [
+   {
+    "cauHoi": "Ai lãnh đạo khởi nghĩa Lam Sơn?",
+    "luaChon": [
+     "Nguyễn Huệ",
+     "Lê Lợi",
+     "Hồ Quý Ly"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Năm 1428 ông lên ngôi vua."
+   },
+   {
+    "cauHoi": "Tác giả Bình Ngô đại cáo?",
+    "luaChon": [
+     "Lê Quý Đôn",
+     "Nguyễn Du",
+     "Nguyễn Trãi"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Viết sau khi kháng chiến thắng lợi."
+   }
+  ]
+ },
+ {
+  "id": "tay-son",
+  "quocGia": "VN",
+  "lop": 8,
+  "thoiGian": "Năm 1771–1789",
+  "tieuDe": "Phong trào Tây Sơn",
+  "noiDung": [
+   "Ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ khởi nghĩa năm 1771.",
+   "Năm 1785, thắng quân Xiêm ở Rạch Gầm – Xoài Mút.",
+   "Xuân 1789, Quang Trung đại phá quân Thanh ở Ngọc Hồi – Đống Đa."
+  ],
+  "yNghia": "Lật đổ các tập đoàn phong kiến cát cứ, đánh tan ngoại xâm.",
+  "cauHoi": [
+   {
+    "cauHoi": "Trận Rạch Gầm – Xoài Mút đánh quân nào?",
+    "luaChon": [
+     "Thanh",
+     "Minh",
+     "Xiêm"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Diễn ra năm 1785."
+   },
+   {
+    "cauHoi": "Nguyễn Huệ lên ngôi lấy hiệu gì?",
+    "luaChon": [
+     "Quang Trung",
+     "Gia Long",
+     "Minh Mạng"
+    ],
+    "dapAn": 0,
+    "giaiThich": "Ông lên ngôi cuối năm 1788."
+   }
+  ]
+ },
+ {
+  "id": "cm-thang-tam",
+  "quocGia": "VN",
+  "lop": 9,
+  "thoiGian": "Năm 1945",
+  "tieuDe": "Cách mạng tháng Tám",
+  "noiDung": [
+   "Thời cơ đến khi Nhật đầu hàng Đồng minh.",
+   "Tổng khởi nghĩa giành chính quyền ở Hà Nội, Huế, Sài Gòn.",
+   "Ngày 2/9, Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Ba Đình."
+  ],
+  "yNghia": "Khai sinh nước Việt Nam Dân chủ Cộng hoà.",
+  "cauHoi": [
+   {
+    "cauHoi": "Tuyên ngôn Độc lập được đọc ngày nào?",
+    "luaChon": [
+     "2/9/1945",
+     "19/8/1945",
+     "30/4/1975"
+    ],
+    "dapAn": 0,
+    "giaiThich": "19/8 là ngày giành chính quyền ở Hà Nội."
+   },
+   {
+    "cauHoi": "Giành chính quyền ở Huế ngày nào?",
+    "luaChon": [
+     "19/8",
+     "23/8",
+     "25/8"
+    ],
+    "dapAn": 1,
+    "giaiThich": "Hà Nội 19/8, Huế 23/8, Sài Gòn 25/8."
+   }
+  ]
+ },
+ {
+  "id": "dien-bien-phu",
+  "quocGia": "VN",
+  "lop": 9,
+  "thoiGian": "13/3 – 7/5/1954",
+  "tieuDe": "Chiến dịch Điện Biên Phủ",
+  "noiDung": [
+   "Đại tướng Võ Nguyên Giáp làm Tư lệnh chiến dịch.",
+   "Chuyển phương châm sang đánh chắc, tiến chắc.",
+   "Toàn thắng ngày 7/5/1954."
+  ],
+  "yNghia": "Góp phần quyết định dẫn đến Hiệp định Genève 1954.",
+  "cauHoi": [
+   {
+    "cauHoi": "Chiến dịch toàn thắng ngày nào?",
+    "luaChon": [
+     "21/7/1954",
+     "7/5/1954",
+     "10/10/1954"
+    ],
+    "dapAn": 1,
+    "giaiThich": "21/7 ký Genève, 10/10 tiếp quản Thủ đô."
+   },
+   {
+    "cauHoi": "Phương châm tác chiến được chọn?",
+    "luaChon": [
+     "Đánh nhanh, giải quyết nhanh",
+     "Phòng ngự bị động",
+     "Đánh chắc, tiến chắc"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Phương án đánh nhanh đã được thay đổi."
+   }
+  ]
+ },
+ {
+  "id": "1975",
+  "quocGia": "VN",
+  "lop": 9,
+  "thoiGian": "Năm 1975",
+  "tieuDe": "Đại thắng mùa Xuân",
+  "noiDung": [
+   "Mở đầu bằng chiến dịch Tây Nguyên (tháng 3).",
+   "Tiếp đến chiến dịch Huế – Đà Nẵng.",
+   "Chiến dịch Hồ Chí Minh toàn thắng ngày 30/4."
+  ],
+  "yNghia": "Kết thúc chiến tranh, thống nhất đất nước về mặt lãnh thổ.",
+  "cauHoi": [
+   {
+    "cauHoi": "Chiến dịch mở đầu năm 1975?",
+    "luaChon": [
+     "Huế – Đà Nẵng",
+     "Hồ Chí Minh",
+     "Tây Nguyên"
+    ],
+    "dapAn": 2,
+    "giaiThich": "Đòn then chốt là Buôn Ma Thuột."
+   },
+   {
+    "cauHoi": "Chiến dịch Hồ Chí Minh toàn thắng ngày nào?",
+    "luaChon": [
+     "30/4/1975",
+     "2/7/1976",
+     "27/1/1973"
+    ],
+    "dapAn": 0,
+    "giaiThich": "1973 ký Paris, 1976 thống nhất về mặt nhà nước."
+   }
+  ]
+ }
+]
