@@ -1,1 +1,0 @@
-try{document.documentElement.dataset.theme=localStorage.getItem("atlasTheme")||"light"}catch(e){document.documentElement.dataset.theme="light"}
