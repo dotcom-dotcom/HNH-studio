@@ -49,7 +49,33 @@
     ],
     "luuY": "Niên đại và một số chi tiết về các đời Hùng Vương chủ yếu được truyền lại qua thư tịch và truyền thuyết; không nên xem mọi con số truyền thống là niên đại đã được xác định tuyệt đối.",
     "mocNam": -700,
-    "thoiKy": "Thời cổ đại"
+    "thoiKy": "Thời cổ đại",
+    "nhanVat": [
+      "Hùng Vương (theo truyền thống)"
+    ],
+    "diaDiem": [
+      "Phong Châu (Phú Thọ)",
+      "Lưu vực sông Hồng",
+      "Lưu vực sông Mã"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "au-lac",
@@ -101,7 +127,31 @@
     ],
     "luuY": "Truyện nỏ thần và Mỵ Châu – Trọng Thủy có giá trị văn hóa, giáo dục; khi học lịch sử cần phân biệt yếu tố truyền thuyết với sự kiện có thể kiểm chứng.",
     "mocNam": -250,
-    "thoiKy": "Thời cổ đại"
+    "thoiKy": "Thời cổ đại",
+    "nhanVat": [
+      "Thục Phán – An Dương Vương"
+    ],
+    "diaDiem": [
+      "Cổ Loa (Đông Anh, Hà Nội)"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "hai-ba-trung",
@@ -153,7 +203,29 @@
     ],
     "luuY": "Không nên giản lược cuộc khởi nghĩa thành một sự kiện riêng lẻ; cần đặt trong bối cảnh xã hội và các phong trào chống đô hộ kéo dài.",
     "mocNam": 40,
-    "thoiKy": "Bắc thuộc và đấu tranh tự chủ"
+    "thoiKy": "Bắc thuộc và đấu tranh tự chủ",
+    "nhanVat": [
+      "Trưng Trắc",
+      "Trưng Nhị",
+      "Mã Viện"
+    ],
+    "diaDiem": [
+      "Hát Môn (Phúc Thọ, Hà Nội)",
+      "Mê Linh"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "bach-dang-938",
@@ -205,7 +277,34 @@
     ],
     "luuY": "Cần phân biệt chiến thắng Bạch Đằng năm 938 của Ngô Quyền với chiến thắng Bạch Đằng năm 1288 thời Trần.",
     "mocNam": 938,
-    "thoiKy": "Buổi đầu độc lập"
+    "thoiKy": "Buổi đầu độc lập",
+    "nhanVat": [
+      "Ngô Quyền",
+      "Lưu Hoằng Tháo",
+      "Kiều Công Tiễn"
+    ],
+    "diaDiem": [
+      "Sông Bạch Đằng",
+      "Cổ Loa"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Ngô Quyền và chiến thắng Bạch Đằng năm 938 – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chienthang-bach-dang-nam-938.html",
+        "ghiChu": "Bài viết chuyên đề về Ngô Quyền và chiến thắng năm 938."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "dinh-bo-linh",
@@ -215,7 +314,11 @@
     "thoiKy": "Buổi đầu độc lập",
     "thoiGian": "Năm 968",
     "tieuDe": "Đinh Bộ Lĩnh thống nhất đất nước",
-    "noiDung": "Đin",
+    "noiDung": [
+      "Đinh Bộ Lĩnh xây dựng lực lượng ở Hoa Lư, liên kết và lần lượt thu phục các sứ quân.",
+      "Năm 968, ông hoàn thành việc thống nhất, lên ngôi Hoàng đế, đặt quốc hiệu Đại Cồ Việt và đóng đô ở Hoa Lư.",
+      "Nhà Đinh tổ chức bộ máy chính quyền, đặt nền tảng cho nhà nước quân chủ độc lập."
+    ],
     "yNghia": "Sự kiện đánh dấu bước củng cố quan trọng của nhà nước độc lập sau hơn một nghìn năm Bắc thuộc.",
     "cauHoi": [
       {
@@ -249,7 +352,31 @@
       "Đinh Bộ Lĩnh – Đinh Tiên Hoàng",
       "Quốc hiệu Đại Cồ Việt, kinh đô Hoa Lư"
     ],
-    "luuY": "Cần phân biệt việc giành quyền tự chủ của Ngô Quyền năm 938 với việc thống nhất đất nước và xưng đế của Đinh Bộ Lĩnh năm 968."
+    "luuY": "Cần phân biệt việc giành quyền tự chủ của Ngô Quyền năm 938 với việc thống nhất đất nước và xưng đế của Đinh Bộ Lĩnh năm 968.",
+    "nhanVat": [
+      "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)"
+    ],
+    "diaDiem": [
+      "Hoa Lư (Ninh Bình)"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "le-hoan-chong-tong",
@@ -259,7 +386,11 @@
     "thoiKy": "Buổi đầu độc lập",
     "thoiGian": "Năm 980–981",
     "tieuDe": "Kháng chiến chống Tống thời Tiền Lê",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 980, Lê Hoàn lên ngôi, lập nhà Tiền Lê và chuẩn bị phòng thủ.",
+      "Năm 981, quân Tống tiến vào Đại Cồ Việt bằng cả đường thủy và đường bộ.",
+      "Quân dân Đại Cồ Việt đánh bại các cánh quân xâm lược; quân Tống phải rút lui."
+    ],
     "yNghia": "Thắng lợi khẳng định khả năng tự bảo vệ của nhà nước Đại Cồ Việt trong giai đoạn đầu xây dựng nền độc lập.",
     "cauHoi": [
       {
@@ -293,7 +424,27 @@
       "981: đánh bại quân Tống",
       "Triều Tiền Lê được thành lập"
     ],
-    "luuY": "Không nhầm cuộc kháng chiến năm 981 với cuộc kháng chiến chống Tống năm 1075–1077 dưới triều Lý."
+    "luuY": "Không nhầm cuộc kháng chiến năm 981 với cuộc kháng chiến chống Tống năm 1075–1077 dưới triều Lý.",
+    "nhanVat": [
+      "Lê Hoàn (Lê Đại Hành)"
+    ],
+    "diaDiem": [
+      "Đại Cồ Việt",
+      "Sông Bạch Đằng"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "doi-do",
@@ -345,7 +496,32 @@
     ],
     "luuY": "Tên gọi Thăng Long gắn với năm 1010; quốc hiệu Đại Việt được đặt dưới thời Lý vào năm 1054, không phải cùng thời điểm dời đô.",
     "mocNam": 1010,
-    "thoiKy": "Thời Lý – Trần"
+    "thoiKy": "Thời Lý – Trần",
+    "nhanVat": [
+      "Lý Công Uẩn (Lý Thái Tổ)"
+    ],
+    "diaDiem": [
+      "Hoa Lư (Ninh Bình)",
+      "Đại La – Thăng Long (Hà Nội)"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "dai-viet-1054",
@@ -355,7 +531,11 @@
     "thoiKy": "Thời Lý – Trần",
     "thoiGian": "Năm 1054",
     "tieuDe": "Đổi quốc hiệu thành Đại Việt",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1054, vua Lý Thánh Tông đổi quốc hiệu từ Đại Cồ Việt thành Đại Việt.",
+      "Triều Lý tiếp tục kiện toàn bộ máy cai trị và mở rộng các hoạt động kinh tế, văn hóa.",
+      "Năm 1070, Văn Miếu được xây dựng; năm 1075, khoa thi Nho học đầu tiên được tổ chức."
+    ],
     "yNghia": "Quốc hiệu là một dấu mốc thể hiện quá trình phát triển và khẳng định bản sắc của quốc gia độc lập.",
     "cauHoi": [
       {
@@ -389,7 +569,32 @@
       "Vua Lý Thánh Tông",
       "Văn Miếu xây dựng năm 1070"
     ],
-    "luuY": "Đừng nhầm năm 1054 (đổi quốc hiệu) với năm 1010 (dời đô ra Thăng Long)."
+    "luuY": "Đừng nhầm năm 1054 (đổi quốc hiệu) với năm 1010 (dời đô ra Thăng Long).",
+    "nhanVat": [
+      "Lý Thánh Tông"
+    ],
+    "diaDiem": [
+      "Thăng Long (Hà Nội)",
+      "Văn Miếu – Quốc Tử Giám"
+    ],
+    "doKho": "Cơ bản",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "chong-tong",
@@ -441,7 +646,28 @@
     ],
     "luuY": "Khi trình bày, cần phân biệt cuộc tiến công năm 1075 với giai đoạn phòng thủ chống quân Tống năm 1076–1077.",
     "mocNam": 1075,
-    "thoiKy": "Thời Lý – Trần"
+    "thoiKy": "Thời Lý – Trần",
+    "nhanVat": [
+      "Lý Thường Kiệt",
+      "Tông Đản"
+    ],
+    "diaDiem": [
+      "Ung – Khâm – Liêm",
+      "Sông Như Nguyệt (sông Cầu)"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "nha-tran-1226",
@@ -451,7 +677,11 @@
     "thoiKy": "Thời Lý – Trần",
     "thoiGian": "Năm 1225–1226",
     "tieuDe": "Nhà Trần thành lập",
-    "noiDung": "Cuố",
+    "noiDung": [
+      "Cuối năm 1225, Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh.",
+      "Năm 1226, triều Trần được xác lập, Trần Thái Tông trở thành vị vua đầu tiên.",
+      "Nhà Trần tổ chức lại bộ máy và xây dựng lực lượng quân sự, chuẩn bị cho những thử thách sau này."
+    ],
     "yNghia": "Nhà Trần xây dựng được một triều đại có khả năng huy động sức mạnh toàn dân trong các cuộc kháng chiến chống Mông – Nguyên.",
     "cauHoi": [
       {
@@ -485,7 +715,27 @@
       "Trần Cảnh – Trần Thái Tông",
       "Nhà Trần thay nhà Lý"
     ],
-    "luuY": "Cần phân biệt thời điểm nhường ngôi cuối năm 1225 và năm 1226 khi triều Trần được xác lập trong cách ghi niên đại phổ biến."
+    "luuY": "Cần phân biệt thời điểm nhường ngôi cuối năm 1225 và năm 1226 khi triều Trần được xác lập trong cách ghi niên đại phổ biến.",
+    "nhanVat": [
+      "Trần Cảnh (Trần Thái Tông)",
+      "Lý Chiêu Hoàng"
+    ],
+    "diaDiem": [
+      "Thăng Long (Hà Nội)"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "mong-nguyen",
@@ -537,7 +787,36 @@
     ],
     "luuY": "Không gộp ba cuộc kháng chiến thành một trận đánh; mỗi lần xâm lược có bối cảnh và diễn biến riêng.",
     "mocNam": 1258,
-    "thoiKy": "Thời Lý – Trần"
+    "thoiKy": "Thời Lý – Trần",
+    "nhanVat": [
+      "Trần Thái Tông",
+      "Trần Nhân Tông",
+      "Trần Quốc Tuấn",
+      "Trần Quang Khải"
+    ],
+    "diaDiem": [
+      "Đông Bộ Đầu",
+      "Chương Dương",
+      "Tây Kết"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Vang mãi bản hùng ca Bạch Đằng giang – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/14095/vang-mai-ban-hung-ca-bach-djang-giang-bai-1.html",
+        "ghiChu": "Tư liệu đọc thêm về chiến thắng Bạch Đằng thời Trần."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "bach-dang-1288",
@@ -547,7 +826,11 @@
     "thoiKy": "Thời Lý – Trần",
     "thoiGian": "Năm 1288",
     "tieuDe": "Chiến thắng Bạch Đằng lần thứ ba",
-    "noiDung": "Quâ",
+    "noiDung": [
+      "Quân Trần tổ chức rút lui chiến lược, thực hiện kế sách làm suy yếu lực lượng và hậu cần của quân Nguyên.",
+      "Đoàn thuyền lương của Trương Văn Hổ bị đánh chặn, khiến quân Nguyên gặp khó khăn nghiêm trọng.",
+      "Trên sông Bạch Đằng, quân Trần do Trần Hưng Đạo chỉ huy bố trí trận địa cọc và lợi dụng thủy triều, đánh tan đoàn thuyền chiến của Ô Mã Nhi."
+    ],
     "yNghia": "Chiến thắng thể hiện nghệ thuật quân sự kết hợp địa hình, thủy triều, nghi binh và đánh vào hậu cần đối phương.",
     "cauHoi": [
       {
@@ -581,7 +864,35 @@
       "Trần Hưng Đạo",
       "Đánh bại cuộc xâm lược Nguyên lần thứ ba"
     ],
-    "luuY": "Đây là chiến thắng Bạch Đằng năm 1288, khác với trận Bạch Đằng năm 938 của Ngô Quyền."
+    "luuY": "Đây là chiến thắng Bạch Đằng năm 1288, khác với trận Bạch Đằng năm 938 của Ngô Quyền.",
+    "nhanVat": [
+      "Trần Quốc Tuấn (Hưng Đạo Đại Vương)",
+      "Ô Mã Nhi",
+      "Trương Văn Hổ"
+    ],
+    "diaDiem": [
+      "Sông Bạch Đằng",
+      "Bãi cọc Yên Giang",
+      "Vân Đồn"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Vang mãi bản hùng ca Bạch Đằng giang – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/14095/vang-mai-ban-hung-ca-bach-djang-giang-bai-1.html",
+        "ghiChu": "Tư liệu đọc thêm về chiến thắng Bạch Đằng thời Trần."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "ho-quy-ly-1400",
@@ -591,7 +902,11 @@
     "thoiKy": "Thời Trần – Hồ",
     "thoiGian": "Năm 1400",
     "tieuDe": "Nhà Hồ thành lập và cải cách",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1400, Hồ Quý Ly phế truất vua Trần, lập nhà Hồ và đổi quốc hiệu thành Đại Ngu.",
+      "Triều Hồ thực hiện cải cách về tiền tệ, thuế khóa, ruộng đất, giáo dục và tổ chức quân đội.",
+      "Những cải cách diễn ra trong thời gian ngắn, gặp sự phản đối và chưa tạo được nền tảng xã hội vững chắc."
+    ],
     "yNghia": "Cải cách thời Hồ cho thấy nỗ lực đổi mới nhà nước nhưng cũng cho thấy cải cách cần sự đồng thuận xã hội và năng lực bảo vệ đất nước.",
     "cauHoi": [
       {
@@ -625,7 +940,32 @@
       "Quốc hiệu Đại Ngu",
       "Cải cách tiền tệ, ruộng đất, hành chính"
     ],
-    "luuY": "Không nên chỉ đánh giá cải cách bằng ý định; cần xem cả cách thực hiện, sự ủng hộ xã hội và bối cảnh quân sự."
+    "luuY": "Không nên chỉ đánh giá cải cách bằng ý định; cần xem cả cách thực hiện, sự ủng hộ xã hội và bối cảnh quân sự.",
+    "nhanVat": [
+      "Hồ Quý Ly"
+    ],
+    "diaDiem": [
+      "Tây Đô (Thanh Hóa)",
+      "Thăng Long"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Quốc hiệu và kinh đô qua các thời kỳ – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/tin-hoat-dong-cua-trung-tam/trien-lam-quoc-hieu-va-kinh-do-dat-nuoc-qua-cac-thoi-ky-lich-su-tu-khoi-thuy-den-nam-1945.htm",
+        "ghiChu": "Tư liệu triển lãm về quốc hiệu và kinh đô; cần đối chiếu với bối cảnh của từng bài."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "minh-xam-luoc-1407",
@@ -635,7 +975,11 @@
     "thoiKy": "Thời Trần – Hồ",
     "thoiGian": "Năm 1406–1407",
     "tieuDe": "Nhà Minh xâm lược và đô hộ Đại Việt",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1406, quân Minh tiến đánh Đại Việt từ nhiều hướng.",
+      "Năm 1407, nhà Hồ thất bại; cha con Hồ Quý Ly bị bắt.",
+      "Nhà Minh thiết lập bộ máy cai trị, tìm cách sáp nhập và đồng hóa Đại Việt."
+    ],
     "yNghia": "Giai đoạn này giúp hiểu bối cảnh trực tiếp dẫn đến cuộc khởi nghĩa Lam Sơn đầu thế kỉ XV.",
     "cauHoi": [
       {
@@ -669,7 +1013,29 @@
       "1407: nhà Hồ thất bại",
       "Ách đô hộ nhà Minh"
     ],
-    "luuY": "Cần phân biệt cuộc xâm lược của nhà Minh đầu thế kỉ XV với thời kỳ Bắc thuộc kéo dài từ trước năm 938."
+    "luuY": "Cần phân biệt cuộc xâm lược của nhà Minh đầu thế kỉ XV với thời kỳ Bắc thuộc kéo dài từ trước năm 938.",
+    "nhanVat": [
+      "Hồ Quý Ly",
+      "Hồ Hán Thương"
+    ],
+    "diaDiem": [
+      "Đại Ngu",
+      "Đông Đô",
+      "Tây Đô"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "lam-son",
@@ -722,7 +1088,31 @@
     ],
     "luuY": "Bình Ngô đại cáo do Nguyễn Trãi soạn năm 1428, gắn với việc tuyên bố thắng lợi và khẳng định nền độc lập.",
     "mocNam": 1418,
-    "thoiKy": "Thời Lê sơ"
+    "thoiKy": "Thời Lê sơ",
+    "nhanVat": [
+      "Lê Lợi",
+      "Nguyễn Trãi",
+      "Lê Lai"
+    ],
+    "diaDiem": [
+      "Lam Sơn (Thanh Hóa)",
+      "Nghệ An",
+      "Tốt Động – Chúc Động",
+      "Chi Lăng – Xương Giang"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "le-so-1428",
@@ -732,7 +1122,11 @@
     "thoiKy": "Thời Lê sơ",
     "thoiGian": "Năm 1428",
     "tieuDe": "Lê Lợi lên ngôi, lập triều Lê sơ",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1428, Lê Lợi lên ngôi Hoàng đế, lấy niên hiệu Thuận Thiên, đặt nền móng triều Lê sơ.",
+      "Nguyễn Trãi soạn Bình Ngô đại cáo, tuyên bố thắng lợi và khẳng định nền độc lập.",
+      "Triều đình từng bước khôi phục kinh tế, tổ chức hành chính và củng cố luật pháp."
+    ],
     "yNghia": "Sự kiện đánh dấu kết quả chính trị của khởi nghĩa Lam Sơn và quá trình tái thiết quốc gia.",
     "cauHoi": [
       {
@@ -766,7 +1160,27 @@
       "Bình Ngô đại cáo – Nguyễn Trãi",
       "Triều Lê sơ"
     ],
-    "luuY": "Bình Ngô đại cáo được công bố năm 1428; cần đặt tác phẩm trong bối cảnh kết thúc kháng chiến chống Minh."
+    "luuY": "Bình Ngô đại cáo được công bố năm 1428; cần đặt tác phẩm trong bối cảnh kết thúc kháng chiến chống Minh.",
+    "nhanVat": [
+      "Lê Lợi (Lê Thái Tổ)",
+      "Nguyễn Trãi"
+    ],
+    "diaDiem": [
+      "Đông Kinh (Thăng Long)"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "hong-duc-1470",
@@ -776,7 +1190,11 @@
     "thoiKy": "Thời Lê sơ",
     "thoiGian": "Thế kỉ XV – thời Lê Thánh Tông",
     "tieuDe": "Cải cách hành chính thời Lê Thánh Tông",
-    "noiDung": "Dướ",
+    "noiDung": [
+      "Dưới thời Lê Thánh Tông, cả nước được tổ chức lại thành các đơn vị hành chính, trong đó có hệ thống 13 đạo thừa tuyên.",
+      "Bộ máy trung ương và địa phương được kiện toàn; luật pháp được chú trọng, tiêu biểu là Quốc triều hình luật.",
+      "Giáo dục Nho học và khoa cử phát triển, góp phần tuyển chọn quan lại."
+    ],
     "yNghia": "Cải cách cho thấy vai trò của thể chế, luật pháp và giáo dục trong quản trị quốc gia thời trung đại.",
     "cauHoi": [
       {
@@ -810,7 +1228,27 @@
       "13 đạo thừa tuyên",
       "Quốc triều hình luật"
     ],
-    "luuY": "Quốc triều hình luật thường được gọi là luật Hồng Đức; việc biên soạn và bổ sung diễn ra trong một quá trình, không phải một ngày duy nhất."
+    "luuY": "Quốc triều hình luật thường được gọi là luật Hồng Đức; việc biên soạn và bổ sung diễn ra trong một quá trình, không phải một ngày duy nhất.",
+    "nhanVat": [
+      "Lê Thánh Tông"
+    ],
+    "diaDiem": [
+      "Thăng Long",
+      "Các đạo thừa tuyên"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "mac-dang-1527",
@@ -820,7 +1258,11 @@
     "thoiKy": "Thời Lê trung hưng",
     "thoiGian": "Năm 1527",
     "tieuDe": "Nhà Mạc thành lập",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1527, Mạc Đăng Dung phế vua Lê, lập triều Mạc.",
+      "Một bộ phận lực lượng trung thành với nhà Lê không chấp nhận sự thay đổi, dẫn tới chiến tranh Nam – Bắc triều.",
+      "Xung đột kéo dài nhiều thập kỉ, gây tổn thất và chia cắt chính trị."
+    ],
     "yNghia": "Sự kiện phản ánh khủng hoảng của chế độ phong kiến và tác động lâu dài của tranh chấp quyền lực.",
     "cauHoi": [
       {
@@ -854,7 +1296,28 @@
       "Nam – Bắc triều",
       "Xung đột kéo dài nhiều thập kỉ"
     ],
-    "luuY": "Không đồng nhất nhà Mạc với toàn bộ thời kỳ Trịnh – Nguyễn phân tranh; đây là những diễn biến và tương quan lực lượng khác nhau."
+    "luuY": "Không đồng nhất nhà Mạc với toàn bộ thời kỳ Trịnh – Nguyễn phân tranh; đây là những diễn biến và tương quan lực lượng khác nhau.",
+    "nhanVat": [
+      "Mạc Đăng Dung",
+      "Lê Chiêu Tông"
+    ],
+    "diaDiem": [
+      "Thăng Long",
+      "Cao Bằng"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "trinh-nguyen-1627",
@@ -864,7 +1327,11 @@
     "thoiKy": "Thời Lê trung hưng",
     "thoiGian": "Từ năm 1627",
     "tieuDe": "Xung đột Trịnh – Nguyễn và tình trạng chia cắt",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1627, chiến tranh Trịnh – Nguyễn bùng nổ trên quy mô lớn.",
+      "Hai bên nhiều lần giao tranh, xây dựng hệ thống phòng tuyến và duy trì chính quyền riêng ở hai vùng.",
+      "Từ năm 1672, chiến sự lớn tạm ngừng; sông Gianh trở thành ranh giới phân chia Đàng Ngoài và Đàng Trong trong thời gian dài."
+    ],
     "yNghia": "Thời kỳ này cho thấy hậu quả của tranh chấp quyền lực kéo dài đối với thống nhất lãnh thổ và đời sống nhân dân.",
     "cauHoi": [
       {
@@ -898,7 +1365,29 @@
       "Chúa Nguyễn – Đàng Trong",
       "1672: chiến sự lớn tạm ngừng"
     ],
-    "luuY": "Năm 1627 thường được dùng làm mốc mở đầu chiến tranh Trịnh – Nguyễn quy mô lớn; tình trạng chia cắt đã hình thành từ trước."
+    "luuY": "Năm 1627 thường được dùng làm mốc mở đầu chiến tranh Trịnh – Nguyễn quy mô lớn; tình trạng chia cắt đã hình thành từ trước.",
+    "nhanVat": [
+      "Trịnh Tráng",
+      "Nguyễn Phúc Nguyên"
+    ],
+    "diaDiem": [
+      "Đàng Ngoài",
+      "Đàng Trong",
+      "Sông Gianh"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "tay-son",
@@ -950,7 +1439,30 @@
     ],
     "luuY": "Cần phân biệt hai chiến thắng: Rạch Gầm – Xoài Mút năm 1785 chống quân Xiêm và Ngọc Hồi – Đống Đa năm 1789 chống quân Thanh.",
     "mocNam": 1771,
-    "thoiKy": "Thời Tây Sơn – Nguyễn"
+    "thoiKy": "Thời Tây Sơn – Nguyễn",
+    "nhanVat": [
+      "Nguyễn Nhạc",
+      "Nguyễn Huệ (Quang Trung)",
+      "Nguyễn Lữ"
+    ],
+    "diaDiem": [
+      "Tây Sơn (Bình Định)",
+      "Rạch Gầm – Xoài Mút",
+      "Ngọc Hồi – Đống Đa"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "tay-son-thang-long-1786",
@@ -960,7 +1472,11 @@
     "thoiKy": "Thời Tây Sơn – Nguyễn",
     "thoiGian": "Năm 1786",
     "tieuDe": "Tây Sơn tiến ra Bắc, lật đổ chính quyền họ Trịnh",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1786, quân Tây Sơn do Nguyễn Huệ chỉ huy tiến ra Bắc.",
+      "Quân Trịnh nhanh chóng thất bại, chính quyền chúa Trịnh bị lật đổ.",
+      "Nguyễn Huệ gặp vua Lê và đưa quân trở về Nam; tình hình chính trị ở Bắc Hà tiếp tục biến động."
+    ],
     "yNghia": "Sự kiện là bước ngoặt trong quá trình phá bỏ các tập đoàn phong kiến cát cứ cuối thế kỉ XVIII.",
     "cauHoi": [
       {
@@ -994,7 +1510,29 @@
       "Lật đổ chính quyền họ Trịnh",
       "Chưa tạo được thống nhất bền vững"
     ],
-    "luuY": "Không nhầm sự kiện tiến ra Bắc năm 1786 với chiến thắng chống quân Thanh năm 1789."
+    "luuY": "Không nhầm sự kiện tiến ra Bắc năm 1786 với chiến thắng chống quân Thanh năm 1789.",
+    "nhanVat": [
+      "Nguyễn Huệ",
+      "Trịnh Tông",
+      "Lê Chiêu Thống"
+    ],
+    "diaDiem": [
+      "Phú Xuân",
+      "Thăng Long"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "nguyen-dynasty-1802",
@@ -1004,7 +1542,11 @@
     "thoiKy": "Thời Tây Sơn – Nguyễn",
     "thoiGian": "Năm 1802",
     "tieuDe": "Gia Long lập triều Nguyễn",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1802, Nguyễn Ánh lên ngôi hoàng đế, lấy niên hiệu Gia Long, đặt quốc hiệu Việt Nam và đóng đô ở Phú Xuân.",
+      "Triều Nguyễn tổ chức lại bộ máy cai trị trên phạm vi cả nước.",
+      "Đầu thế kỉ XIX, nhà nước tăng cường quản lý lãnh thổ, luật pháp và hệ thống hành chính."
+    ],
     "yNghia": "Việc thống nhất chính quyền sau thời kỳ phân tranh tạo ra một nhà nước tập quyền mới, nhưng những lựa chọn chính sách về sau cũng đặt ra nhiều thách thức.",
     "cauHoi": [
       {
@@ -1038,7 +1580,32 @@
       "Kinh đô Phú Xuân (Huế)",
       "Triều Nguyễn"
     ],
-    "luuY": "Quốc hiệu Việt Nam được sử dụng từ năm 1804 theo một số mốc tư liệu; cần tránh gộp mọi quyết định quốc hiệu vào ngày lên ngôi năm 1802."
+    "luuY": "Quốc hiệu Việt Nam được sử dụng từ năm 1804 theo một số mốc tư liệu; cần tránh gộp mọi quyết định quốc hiệu vào ngày lên ngôi năm 1802.",
+    "nhanVat": [
+      "Nguyễn Ánh (Gia Long)"
+    ],
+    "diaDiem": [
+      "Phú Xuân (Huế)",
+      "Thăng Long"
+    ],
+    "doKho": "Trung bình",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Châu bản triều Nguyễn – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/chau-ban-trieu-nguyen/gioi-thieu.htm",
+        "ghiChu": "Kho văn bản hành chính gốc của triều Nguyễn, hữu ích khi tìm hiểu thế kỷ XIX–1945."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "phap-xam-luoc-1858",
@@ -1048,7 +1615,11 @@
     "thoiKy": "Thời cận đại",
     "thoiGian": "Năm 1858",
     "tieuDe": "Liên quân Pháp – Tây Ban Nha nổ súng xâm lược",
-    "noiDung": "Ngà",
+    "noiDung": [
+      "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng tấn công Đà Nẵng.",
+      "Quân dân Việt Nam kháng cự, khiến kế hoạch đánh nhanh chiếm nhanh của Pháp không đạt mục tiêu ban đầu.",
+      "Pháp chuyển hướng tiến công vào Gia Định năm 1859, mở rộng chiến tranh xâm lược."
+    ],
     "yNghia": "Sự kiện mở đầu quá trình mất dần chủ quyền của triều Nguyễn và phong trào kháng chiến chống Pháp kéo dài.",
     "cauHoi": [
       {
@@ -1082,7 +1653,33 @@
       "Liên quân Pháp – Tây Ban Nha",
       "1859: Pháp đánh Gia Định"
     ],
-    "luuY": "Không mô tả cuộc xâm lược như một sự kiện kết thúc ngay năm 1858; quá trình chinh phục diễn ra qua nhiều giai đoạn."
+    "luuY": "Không mô tả cuộc xâm lược như một sự kiện kết thúc ngay năm 1858; quá trình chinh phục diễn ra qua nhiều giai đoạn.",
+    "nhanVat": [
+      "Napoléon III",
+      "Tự Đức"
+    ],
+    "diaDiem": [
+      "Đà Nẵng",
+      "Gia Định"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Châu bản triều Nguyễn – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/chau-ban-trieu-nguyen/gioi-thieu.htm",
+        "ghiChu": "Kho văn bản hành chính gốc của triều Nguyễn, hữu ích khi tìm hiểu thế kỷ XIX–1945."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "hiep-uoc-patenotre-1884",
@@ -1092,7 +1689,11 @@
     "thoiKy": "Thời cận đại",
     "thoiGian": "Năm 1883–1884",
     "tieuDe": "Triều Nguyễn ký các hiệp ước với Pháp",
-    "noiDung": "Năm",
+    "noiDung": [
+      "Năm 1883, triều Nguyễn ký Hiệp ước Harmand.",
+      "Năm 1884, Hiệp ước Patenôtre được ký, xác lập chế độ bảo hộ của Pháp trên phần lớn lãnh thổ Việt Nam.",
+      "Phong trào chống Pháp tiếp tục diễn ra, trong đó có phong trào Cần Vương từ năm 1885."
+    ],
     "yNghia": "Các hiệp ước đánh dấu bước ngoặt lớn trong việc mất chủ quyền của triều Nguyễn và mở rộng bộ máy cai trị thuộc địa.",
     "cauHoi": [
       {
@@ -1126,7 +1727,34 @@
       "1884: Hiệp ước Patenôtre",
       "1885: phong trào Cần Vương"
     ],
-    "luuY": "Cần phân biệt hiệp ước năm 1884 với cuộc tấn công Đà Nẵng năm 1858 và phong trào Cần Vương năm 1885."
+    "luuY": "Cần phân biệt hiệp ước năm 1884 với cuộc tấn công Đà Nẵng năm 1858 và phong trào Cần Vương năm 1885.",
+    "nhanVat": [
+      "Hàm Nghi",
+      "Tự Đức",
+      "Jules Patenôtre"
+    ],
+    "diaDiem": [
+      "Huế",
+      "Thuận An"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Châu bản triều Nguyễn – Trung tâm Lưu trữ Quốc gia",
+        "url": "https://www.archives.org.vn/chau-ban-trieu-nguyen/gioi-thieu.htm",
+        "ghiChu": "Kho văn bản hành chính gốc của triều Nguyễn, hữu ích khi tìm hiểu thế kỷ XIX–1945."
+      },
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "dang-cong-san-1930",
@@ -1136,7 +1764,11 @@
     "thoiKy": "Thời cận đại",
     "thoiGian": "Ngày 3/2/1930",
     "tieuDe": "Đảng Cộng sản Việt Nam thành lập",
-    "noiDung": "Đầu",
+    "noiDung": [
+      "Đầu năm 1930, Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản tại Cửu Long, Hương Cảng.",
+      "Ngày 3/2/1930, Đảng Cộng sản Việt Nam được thành lập.",
+      "Hội nghị thông qua những văn kiện chính trị quan trọng, xác định phương hướng cách mạng."
+    ],
     "yNghia": "Sự kiện tạo ra tổ chức lãnh đạo thống nhất cho phong trào cách mạng, có ảnh hưởng sâu rộng đến tiến trình lịch sử Việt Nam thế kỉ XX.",
     "cauHoi": [
       {
@@ -1170,7 +1802,27 @@
       "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất",
       "Hội nghị tại Cửu Long, Hương Cảng"
     ],
-    "luuY": "Ngày thành lập được kỷ niệm là 3/2/1930; cần phân biệt với sự ra đời của các tổ chức cộng sản riêng rẽ trong năm 1929."
+    "luuY": "Ngày thành lập được kỷ niệm là 3/2/1930; cần phân biệt với sự ra đời của các tổ chức cộng sản riêng rẽ trong năm 1929.",
+    "nhanVat": [
+      "Nguyễn Ái Quốc",
+      "Trần Phú"
+    ],
+    "diaDiem": [
+      "Cửu Long, Hương Cảng (Hong Kong)"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "viet-minh-1941",
@@ -1180,7 +1832,11 @@
     "thoiKy": "Cách mạng và kháng chiến",
     "thoiGian": "Tháng 5/1941",
     "tieuDe": "Mặt trận Việt Minh thành lập",
-    "noiDung": "Thá",
+    "noiDung": [
+      "Tháng 5/1941, Hội nghị Trung ương lần thứ tám họp tại Pác Bó, Cao Bằng.",
+      "Hội nghị xác định giải phóng dân tộc là nhiệm vụ cấp thiết và chủ trương thành lập Mặt trận Việt Minh.",
+      "Việt Minh xây dựng lực lượng chính trị, phát triển căn cứ và chuẩn bị cho tổng khởi nghĩa."
+    ],
     "yNghia": "Sự kiện cho thấy vai trò của việc xác định đúng nhiệm vụ chiến lược và xây dựng khối đoàn kết dân tộc trong hoàn cảnh lịch sử cụ thể.",
     "cauHoi": [
       {
@@ -1214,7 +1870,28 @@
       "Pác Bó – Cao Bằng",
       "Mặt trận Việt Minh"
     ],
-    "luuY": "Không đồng nhất ngày thành lập Mặt trận Việt Minh với ngày thành lập Đảng Cộng sản Việt Nam."
+    "luuY": "Không đồng nhất ngày thành lập Mặt trận Việt Minh với ngày thành lập Đảng Cộng sản Việt Nam.",
+    "nhanVat": [
+      "Nguyễn Ái Quốc – Hồ Chí Minh",
+      "Trường Chinh",
+      "Võ Nguyên Giáp"
+    ],
+    "diaDiem": [
+      "Pác Bó (Cao Bằng)"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "cm-thang-tam",
@@ -1266,7 +1943,31 @@
     ],
     "luuY": "Phân biệt ngày giành chính quyền ở từng đô thị với ngày 2/9/1945 – ngày Chủ tịch Hồ Chí Minh công bố Tuyên ngôn Độc lập.",
     "mocNam": 1945,
-    "thoiKy": "Cách mạng và kháng chiến"
+    "thoiKy": "Cách mạng và kháng chiến",
+    "nhanVat": [
+      "Hồ Chí Minh",
+      "Trần Trọng Kim",
+      "Võ Nguyên Giáp"
+    ],
+    "diaDiem": [
+      "Hà Nội",
+      "Huế",
+      "Sài Gòn",
+      "Quảng trường Ba Đình"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "toan-quoc-khang-chien-1946",
@@ -1276,7 +1977,11 @@
     "thoiKy": "Cách mạng và kháng chiến",
     "thoiGian": "Ngày 19/12/1946",
     "tieuDe": "Toàn quốc kháng chiến chống Pháp",
-    "noiDung": "Ngà",
+    "noiDung": [
+      "Ngày 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến.",
+      "Quân dân Hà Nội và nhiều địa phương chiến đấu, mở đầu cuộc kháng chiến lâu dài.",
+      "Các cơ quan, lực lượng và một bộ phận nhân dân rút khỏi đô thị để xây dựng căn cứ và tổ chức kháng chiến."
+    ],
     "yNghia": "Sự kiện mở đầu cuộc kháng chiến toàn quốc, thể hiện quyết tâm bảo vệ nền độc lập vừa giành được.",
     "cauHoi": [
       {
@@ -1310,7 +2015,28 @@
       "Lời kêu gọi Toàn quốc kháng chiến",
       "Kháng chiến lâu dài"
     ],
-    "luuY": "Cần phân biệt ngày 19/12/1946 với ngày 23/9/1945, thời điểm kháng chiến chống Pháp bắt đầu ở Nam Bộ."
+    "luuY": "Cần phân biệt ngày 19/12/1946 với ngày 23/9/1945, thời điểm kháng chiến chống Pháp bắt đầu ở Nam Bộ.",
+    "nhanVat": [
+      "Hồ Chí Minh",
+      "Võ Nguyên Giáp"
+    ],
+    "diaDiem": [
+      "Hà Nội",
+      "Việt Bắc"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "dien-bien-phu",
@@ -1362,7 +2088,29 @@
     ],
     "luuY": "Ngày 7/5 là ngày chiến dịch toàn thắng; Hiệp định Genève được ký vào tháng 7/1954, không phải cùng ngày.",
     "mocNam": 1954,
-    "thoiKy": "Cách mạng và kháng chiến"
+    "thoiKy": "Cách mạng và kháng chiến",
+    "nhanVat": [
+      "Võ Nguyên Giáp",
+      "Hồ Chí Minh",
+      "Đờ Cát"
+    ],
+    "diaDiem": [
+      "Điện Biên Phủ",
+      "Mường Thanh"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "hiep-dinh-paris-1973",
@@ -1372,7 +2120,11 @@
     "thoiKy": "Cách mạng và kháng chiến",
     "thoiGian": "Ngày 27/1/1973",
     "tieuDe": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam",
-    "noiDung": "Ngà",
+    "noiDung": [
+      "Ngày 27/1/1973, Hiệp định Paris được ký kết.",
+      "Hiệp định quy định Hoa Kỳ và các nước tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam; quân Mỹ và đồng minh rút khỏi miền Nam theo các điều khoản.",
+      "Sau hiệp định, chiến tranh ở miền Nam vẫn tiếp diễn giữa các lực lượng Việt Nam."
+    ],
     "yNghia": "Sự kiện cho thấy vai trò của đấu tranh ngoại giao kết hợp với đấu tranh chính trị và quân sự.",
     "cauHoi": [
       {
@@ -1406,7 +2158,28 @@
       "Ký tại Paris",
       "Quân Mỹ rút theo hiệp định"
     ],
-    "luuY": "Không nhầm việc ký Hiệp định Paris năm 1973 với việc kết thúc chiến tranh ngày 30/4/1975."
+    "luuY": "Không nhầm việc ký Hiệp định Paris năm 1973 với việc kết thúc chiến tranh ngày 30/4/1975.",
+    "nhanVat": [
+      "Lê Đức Thọ",
+      "Henry Kissinger",
+      "Nguyễn Thị Bình"
+    ],
+    "diaDiem": [
+      "Paris (Pháp)"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "1975",
@@ -1458,7 +2231,31 @@
     ],
     "luuY": "Cần phân biệt mốc kết thúc chiến tranh 30/4/1975 với mốc thống nhất đất nước về mặt nhà nước năm 1976.",
     "mocNam": 1975,
-    "thoiKy": "Việt Nam hiện đại"
+    "thoiKy": "Việt Nam hiện đại",
+    "nhanVat": [
+      "Văn Tiến Dũng",
+      "Võ Nguyên Giáp",
+      "Nguyễn Văn Thiệu"
+    ],
+    "diaDiem": [
+      "Tây Nguyên",
+      "Huế",
+      "Đà Nẵng",
+      "Sài Gòn – Dinh Độc Lập"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   },
   {
     "id": "thong-nhat-nha-nuoc-1976",
@@ -1468,7 +2265,11 @@
     "thoiKy": "Việt Nam hiện đại",
     "thoiGian": "Ngày 2/7/1976",
     "tieuDe": "Thống nhất đất nước về mặt nhà nước",
-    "noiDung": "Ngà",
+    "noiDung": [
+      "Ngày 25/4/1976, cử tri cả nước tham gia tổng tuyển cử bầu Quốc hội chung.",
+      "Kỳ họp thứ nhất Quốc hội khóa VI quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, Quốc kỳ, Quốc huy, Quốc ca và các thiết chế trung ương.",
+      "Ngày 2/7/1976 thường được ghi nhận là mốc thống nhất về mặt nhà nước."
+    ],
     "yNghia": "Sự kiện hoàn tất một bước quan trọng của quá trình thống nhất đất nước sau chiến tranh và mở ra thời kỳ xây dựng, phát triển trong hòa bình.",
     "cauHoi": [
       {
@@ -1502,6 +2303,27 @@
       "2/7/1976: tên nước mới",
       "Quốc hội khóa VI"
     ],
-    "luuY": "Phân biệt thống nhất về lãnh thổ sau 30/4/1975 với thống nhất về mặt nhà nước năm 1976."
+    "luuY": "Phân biệt thống nhất về lãnh thổ sau 30/4/1975 với thống nhất về mặt nhà nước năm 1976.",
+    "nhanVat": [
+      "Quốc hội khóa VI",
+      "Tôn Đức Thắng"
+    ],
+    "diaDiem": [
+      "Hà Nội",
+      "Thành phố Hồ Chí Minh"
+    ],
+    "doKho": "Nâng cao",
+    "goiTuDuy": [
+      "Nguyên nhân nào khiến sự kiện này xuất hiện trong bối cảnh đó?",
+      "Nhân vật, địa điểm hoặc điều kiện nào tác động rõ nhất đến kết quả?",
+      "Có thể dùng loại tư liệu nào để kiểm chứng thông tin trong bài?"
+    ],
+    "tuLieu": [
+      {
+        "ten": "Trưng bày Lịch sử Việt Nam – Bảo tàng Lịch sử Quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/4001/Trung-bay-thuong-xuyen",
+        "ghiChu": "Nguồn tham khảo tổng quan theo các giai đoạn lịch sử."
+      }
+    ]
   }
 ]
