@@ -172,4 +172,86 @@ window.__hnhLessons=lessons;
  if(frame.contentDocument?.readyState==='complete')attach();
 })();
 
+(function improveStudyHub(){
+ const frame=document.getElementById('legacyApp');if(!frame)return;
+ function install(){
+  try{
+   const w=frame.contentWindow,d=w.document,hub=d.getElementById('learningHub');
+   if(!hub||w.__hnhCompactStudyInstalled)return;
+   w.__hnhCompactStudyInstalled=true;
+   const style=d.createElement('style');
+   style.textContent=`
+    #learningHub{padding:12px!important}
+    #learningHub>.panelhead{padding-bottom:9px!important;margin-bottom:10px!important}
+    #learningHub .hub-tabs{gap:6px;margin-bottom:10px}
+    #learningHub .hub-tab{padding:7px 10px;font-size:11px}
+    #learningHub .ls-bar{gap:7px;margin-bottom:9px}
+    #learningHub .ls-bar span{font-size:10px}
+    #learningHub .hub-select{padding:7px 9px;font-size:11px;max-width:100%}
+    #learningHub .lesson-sphere-layout{grid-template-columns:minmax(170px,.52fr) minmax(0,1.48fr)!important;gap:10px!important;align-items:start}
+    #learningHub .lesson-sphere-stage{min-height:0!important;padding:7px!important}
+    #learningHub #lessonSphere{max-width:230px!important;margin:auto}
+    #learningHub #lessonDetail{min-width:0}
+    #learningHub .ls-card{padding:12px!important;margin:0!important}
+    .hnh-study-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+    .hnh-study-top .meta{font-size:10px}
+    .hnh-study-tabs{display:flex;gap:5px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:7px;margin:9px 0}
+    .hnh-study-tabs button{font-size:11px;padding:6px 10px}
+    .hnh-study-tabs button.active{border-color:var(--gold);color:var(--gold);background:#d6ad6018}
+    .hnh-study-pane[hidden]{display:none!important}
+    .hnh-study-lead,.hnh-study-think{padding:10px 11px;border-radius:9px;background:#68b7c812;border:1px solid #68b7c833;margin:8px 0}
+    .hnh-study-lead b,.hnh-study-think b{font-size:11px;color:var(--cyan)}
+    .hnh-study-lead p,.hnh-study-think p{font-size:12px;line-height:1.65;margin:5px 0 0;color:var(--text)}
+    .hnh-study-pane h4{font-size:11px;letter-spacing:.7px;color:var(--gold);margin:12px 0 6px}
+    .hnh-study-outline{margin:0;padding-left:22px}
+    .hnh-study-outline li{font-size:12px;line-height:1.55;margin:5px 0;color:var(--text)}
+    .hnh-study-flow{display:flex;flex-direction:column;gap:4px;max-width:520px;margin:10px auto}
+    .hnh-study-node{display:flex;gap:9px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#102a40}
+    .hnh-study-node i{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#d6ad6022;color:var(--gold);font-style:normal;font-size:10px;font-weight:800}
+    .hnh-study-node b{font-size:11px;font-weight:600;line-height:1.4}
+    .hnh-study-arrow{text-align:center;color:var(--gold);font-size:13px;line-height:1}
+    .hnh-study-timeline{list-style:none;padding:0;margin:8px 0}
+    .hnh-study-timeline li{display:flex;gap:9px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #ffffff10}
+    .hnh-study-timeline i{font-style:normal;flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#68b7c822;color:var(--cyan);font-size:10px}
+    .hnh-study-timeline b{display:block;font-size:11px}.hnh-study-timeline small{display:block;color:var(--muted);font-size:9px;margin-top:2px}
+    .hnh-study-details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:7px 0;background:#0d2032}
+    .hnh-study-details summary{cursor:pointer;color:var(--gold);font-size:11px;font-weight:700}
+    .hnh-study-details p{font-size:12px;line-height:1.65;color:var(--text);margin:7px 0}
+    .hnh-study-questions{padding-left:20px}
+    .hnh-study-questions li{font-size:12px;line-height:1.6;margin:7px 0}
+    .hnh-study-foot{font-size:10px;color:var(--muted);line-height:1.5}
+    [data-theme=light] .hnh-study-node,[data-theme=light] .hnh-study-details{background:#f4f8fb}
+    @media(max-width:760px){
+     #learningHub .lesson-sphere-layout{grid-template-columns:minmax(0,1fr)!important}
+     #learningHub .lesson-sphere-stage{max-width:205px;margin:0 auto;width:100%}
+     #learningHub #lessonSphere{max-width:195px!important}
+     #learningHub .ls-bar>*{flex:1 1 130px;min-width:0}
+     #learningHub .ls-bar span{flex:1 0 100%}
+    }`;
+   d.head.appendChild(style);
+   const lessons=w.eval('historyLessons');
+   if(!Array.isArray(lessons))return;
+   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+   const original=w.openLesson;
+   w.openLesson=function(i){
+    const x=lessons[i],detail=d.getElementById('lessonDetail');if(!x||!detail){return original?.(i)}
+    const parts=(x.learn.match(/[^.!?]+[.!?]+/g)||[x.learn]).map(v=>v.trim()).filter(Boolean);
+    const topics=x.topics||[],qs=x.questions||[];
+    const flow=topics.map((t,n)=>'<div class="hnh-study-node"><i>'+String(n+1).padStart(2,'0')+'</i><b>'+esc(t)+'</b></div>').join('<div class="hnh-study-arrow">↓</div>');
+    const timeline=topics.map((t,n)=>'<li><i>'+(n+1)+'</i><div><b>'+esc(t)+'</b><small>'+(n===0?'Nội dung nền tảng':n===topics.length-1?'Khái quát và liên hệ':'Nội dung trọng tâm')+'</small></div></li>').join('');
+    detail.innerHTML='<article class="lesson-body ls-card"><div class="hnh-study-top"><div class="meta">LỚP '+x.grade+' · '+esc(x.period)+'</div><span class="meta">'+topics.length+' nội dung trọng tâm</span></div><h3>'+esc(x.title)+'</h3><div class="hnh-study-tabs" role="tablist"><button type="button" class="active" data-hnh-tab="learn">Bài học</button><button type="button" data-hnh-tab="map">Lược đồ</button><button type="button" data-hnh-tab="review">Ôn tập</button></div><section class="hnh-study-pane" data-hnh-pane="learn"><div class="hnh-study-lead"><b>Khái quát</b><p>'+esc(parts[0]||x.learn)+'</p></div><h4>KIẾN THỨC CẦN NẮM</h4><ol class="hnh-study-outline">'+topics.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol><details class="hnh-study-details" open><summary>Nội dung giải thích</summary><div>'+(parts.slice(1).map(p=>'<p>'+esc(p)+'</p>').join('')||'<p>'+esc(x.learn)+'</p>')+'</div></details><div class="hnh-study-think"><b>Góc tư duy lịch sử</b><p>Đặt câu hỏi về bối cảnh, nguyên nhân, diễn biến, kết quả và ý nghĩa. Hãy phân biệt dữ kiện có tư liệu xác nhận với cách giải thích của người nghiên cứu.</p></div></section><section class="hnh-study-pane" data-hnh-pane="map" hidden><h4>LƯỢC ĐỒ KIẾN THỨC · TRÌNH TỰ NỘI DUNG</h4><div class="hnh-study-flow">'+flow+'</div><h4>CÁC CHẶNG GHI NHỚ</h4><ol class="hnh-study-timeline">'+timeline+'</ol><p class="hnh-study-foot">Đây là lược đồ hệ thống hóa các ý chính của bài, không thay thế bản đồ địa lý hoặc lược đồ chiến dịch chuyên đề.</p></section><section class="hnh-study-pane" data-hnh-pane="review" hidden><h4>CÂU HỎI TỰ KIỂM TRA</h4><p class="hnh-study-foot">Hãy thử tự trả lời trước khi xem gợi ý.</p><ol class="hnh-study-questions">'+qs.map(q=>'<li>'+esc(q)+'</li>').join('')+'</ol><div class="hnh-study-think"><b>Cách tự ôn tập</b><p>Tóm tắt bài bằng 3–5 ý, tự vẽ lại lược đồ không nhìn tài liệu, rồi kiểm tra các khái niệm và mốc dễ nhầm.</p></div></section><div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px"><button class="sk-hook" type="button" data-ti="lesson" data-p="'+i+'"><span class="sk-avatar" aria-hidden="true"></span> Hỏi Sử Ký về bài này</button><button id="markLesson" type="button">'+(w.completedLessons?.includes(i)?'Đã hoàn thành ✓':'Đánh dấu đã học')+'</button></div></article>';
+    detail.querySelectorAll('[data-hnh-tab]').forEach(b=>b.onclick=()=>{detail.querySelectorAll('[data-hnh-tab]').forEach(t=>t.classList.toggle('active',t===b));detail.querySelectorAll('[data-hnh-pane]').forEach(p=>{p.hidden=p.dataset.hnhPane!==b.dataset.hnhTab})});
+    const mark=detail.querySelector('#markLesson');if(mark)mark.onclick=()=>{if(w.completedLessons&&!w.completedLessons.includes(i))w.completedLessons.push(i);w.openLesson(i)};
+   };
+   if(typeof w.renderLessons==='function'){
+    const prior=w.renderLessons;
+    w.renderLessons=function(){prior();const f=d.getElementById('gradeFilter'),sel=d.getElementById('lessonSelect');if(f)f.setAttribute('aria-label','Lọc bài theo khối lớp');if(sel)sel.setAttribute('aria-label','Chọn bài học');};
+   }
+   if(typeof w.hubTab!=='undefined')w.renderHub?.();
+  }catch(e){console.warn('HNH study hub enhancement',e)}
+ }
+ frame.addEventListener('load',install);
+ if(frame.contentDocument?.readyState==='complete')install();
+})();
+
 </script></body></html>
