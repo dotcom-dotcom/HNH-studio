@@ -47,7 +47,9 @@
       "Lúa nước – văn hóa Đông Sơn",
       "Niên đại Văn Lang là ước lệ, cần đối chiếu tư liệu khảo cổ và truyền thuyết."
     ],
-    "luuY": "Niên đại và một số chi tiết về các đời Hùng Vương chủ yếu được truyền lại qua thư tịch và truyền thuyết; không nên xem mọi con số truyền thống là niên đại đã được xác định tuyệt đối."
+    "luuY": "Niên đại và một số chi tiết về các đời Hùng Vương chủ yếu được truyền lại qua thư tịch và truyền thuyết; không nên xem mọi con số truyền thống là niên đại đã được xác định tuyệt đối.",
+    "mocNam": -700,
+    "thoiKy": "Thời cổ đại"
   },
   {
     "id": "au-lac",
@@ -97,7 +99,9 @@
       "Kinh đô Cổ Loa",
       "Mốc 179 TCN thường dùng; cần phân biệt truyền thuyết nỏ thần với chứng cứ lịch sử."
     ],
-    "luuY": "Truyện nỏ thần và Mỵ Châu – Trọng Thủy có giá trị văn hóa, giáo dục; khi học lịch sử cần phân biệt yếu tố truyền thuyết với sự kiện có thể kiểm chứng."
+    "luuY": "Truyện nỏ thần và Mỵ Châu – Trọng Thủy có giá trị văn hóa, giáo dục; khi học lịch sử cần phân biệt yếu tố truyền thuyết với sự kiện có thể kiểm chứng.",
+    "mocNam": -250,
+    "thoiKy": "Thời cổ đại"
   },
   {
     "id": "hai-ba-trung",
@@ -147,7 +151,9 @@
       "Trưng Trắc – Trưng Nhị",
       "Năm 43: bị đàn áp bởi quân Mã Viện"
     ],
-    "luuY": "Không nên giản lược cuộc khởi nghĩa thành một sự kiện riêng lẻ; cần đặt trong bối cảnh xã hội và các phong trào chống đô hộ kéo dài."
+    "luuY": "Không nên giản lược cuộc khởi nghĩa thành một sự kiện riêng lẻ; cần đặt trong bối cảnh xã hội và các phong trào chống đô hộ kéo dài.",
+    "mocNam": 40,
+    "thoiKy": "Bắc thuộc và đấu tranh tự chủ"
   },
   {
     "id": "bach-dang-938",
@@ -197,7 +203,97 @@
       "Sông Bạch Đằng – bãi cọc – thủy triều",
       "Chiến thắng mở ra thời kỳ độc lập tự chủ lâu dài"
     ],
-    "luuY": "Cần phân biệt chiến thắng Bạch Đằng năm 938 của Ngô Quyền với chiến thắng Bạch Đằng năm 1288 thời Trần."
+    "luuY": "Cần phân biệt chiến thắng Bạch Đằng năm 938 của Ngô Quyền với chiến thắng Bạch Đằng năm 1288 thời Trần.",
+    "mocNam": 938,
+    "thoiKy": "Buổi đầu độc lập"
+  },
+  {
+    "id": "dinh-bo-linh",
+    "quocGia": "VN",
+    "lop": 6,
+    "mocNam": 968,
+    "thoiKy": "Buổi đầu độc lập",
+    "thoiGian": "Năm 968",
+    "tieuDe": "Đinh Bộ Lĩnh thống nhất đất nước",
+    "noiDung": "Đin",
+    "yNghia": "Sự kiện đánh dấu bước củng cố quan trọng của nhà nước độc lập sau hơn một nghìn năm Bắc thuộc.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai thống nhất đất nước năm 968?",
+        "luaChon": [
+          "Đinh Bộ Lĩnh",
+          "Lê Hoàn",
+          "Ngô Quyền"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân và lập nhà Đinh."
+      },
+      {
+        "cauHoi": "Quốc hiệu được đặt năm 968 là gì?",
+        "luaChon": [
+          "Đại Việt",
+          "Đại Cồ Việt",
+          "Vạn Xuân"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Đại Việt là quốc hiệu được đặt năm 1054 dưới thời Lý."
+      }
+    ],
+    "boiCanh": "Sau thời kỳ Ngô Quyền giành quyền tự chủ, các thế lực cát cứ nổi lên, sử gọi là loạn 12 sứ quân. Đất nước chưa có một chính quyền trung ương đủ mạnh để thống nhất.",
+    "nguyenNhan": "Nhu cầu chấm dứt chiến tranh giữa các lực lượng địa phương, ổn định đời sống và củng cố nền tự chủ thúc đẩy quá trình thống nhất.",
+    "dienBien": "Đinh Bộ Lĩnh xây dựng lực lượng ở Hoa Lư, liên kết và lần lượt thu phục các sứ quân.\nNăm 968, ông hoàn thành việc thống nhất, lên ngôi Hoàng đế, đặt quốc hiệu Đại Cồ Việt và đóng đô ở Hoa Lư.\nNhà Đinh tổ chức bộ máy chính quyền, đặt nền tảng cho nhà nước quân chủ độc lập.",
+    "ketQua": "Tình trạng cát cứ cơ bản chấm dứt; Đại Cồ Việt trở thành quốc gia thống nhất.",
+    "yNghiaMoRong": "Sự kiện đánh dấu bước củng cố quan trọng của nhà nước độc lập sau hơn một nghìn năm Bắc thuộc.",
+    "ghiNho": [
+      "968: thống nhất đất nước",
+      "Đinh Bộ Lĩnh – Đinh Tiên Hoàng",
+      "Quốc hiệu Đại Cồ Việt, kinh đô Hoa Lư"
+    ],
+    "luuY": "Cần phân biệt việc giành quyền tự chủ của Ngô Quyền năm 938 với việc thống nhất đất nước và xưng đế của Đinh Bộ Lĩnh năm 968."
+  },
+  {
+    "id": "le-hoan-chong-tong",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 981,
+    "thoiKy": "Buổi đầu độc lập",
+    "thoiGian": "Năm 980–981",
+    "tieuDe": "Kháng chiến chống Tống thời Tiền Lê",
+    "noiDung": "Năm",
+    "yNghia": "Thắng lợi khẳng định khả năng tự bảo vệ của nhà nước Đại Cồ Việt trong giai đoạn đầu xây dựng nền độc lập.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai lãnh đạo kháng chiến chống Tống năm 981?",
+        "luaChon": [
+          "Lê Hoàn",
+          "Lý Thường Kiệt",
+          "Trần Quốc Tuấn"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Lê Hoàn, tức vua Lê Đại Hành, lãnh đạo cuộc kháng chiến."
+      },
+      {
+        "cauHoi": "Triều đại nào được thành lập khi Lê Hoàn lên ngôi?",
+        "luaChon": [
+          "Nhà Lý",
+          "Tiền Lê",
+          "Nhà Trần"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Lê Hoàn mở đầu triều Tiền Lê."
+      }
+    ],
+    "boiCanh": "Năm 979, Đinh Tiên Hoàng và con trưởng bị sát hại. Triều đình đứng trước nguy cơ rối ren trong khi nhà Tống chuẩn bị xâm lược.",
+    "nguyenNhan": "Trước sức ép bên ngoài và yêu cầu thống nhất lực lượng, Lê Hoàn được triều thần và Thái hậu Dương Vân Nga ủng hộ lên ngôi, tổ chức kháng chiến.",
+    "dienBien": "Năm 980, Lê Hoàn lên ngôi, lập nhà Tiền Lê và chuẩn bị phòng thủ.\nNăm 981, quân Tống tiến vào Đại Cồ Việt bằng cả đường thủy và đường bộ.\nQuân dân Đại Cồ Việt đánh bại các cánh quân xâm lược; quân Tống phải rút lui.",
+    "ketQua": "Cuộc xâm lược của nhà Tống bị đẩy lùi, nền độc lập được bảo vệ.",
+    "yNghiaMoRong": "Thắng lợi khẳng định khả năng tự bảo vệ của nhà nước Đại Cồ Việt trong giai đoạn đầu xây dựng nền độc lập.",
+    "ghiNho": [
+      "980: Lê Hoàn lên ngôi",
+      "981: đánh bại quân Tống",
+      "Triều Tiền Lê được thành lập"
+    ],
+    "luuY": "Không nhầm cuộc kháng chiến năm 981 với cuộc kháng chiến chống Tống năm 1075–1077 dưới triều Lý."
   },
   {
     "id": "doi-do",
@@ -247,7 +343,53 @@
       "1010: dời đô từ Hoa Lư ra Đại La",
       "Đại La đổi tên thành Thăng Long"
     ],
-    "luuY": "Tên gọi Thăng Long gắn với năm 1010; quốc hiệu Đại Việt được đặt dưới thời Lý vào năm 1054, không phải cùng thời điểm dời đô."
+    "luuY": "Tên gọi Thăng Long gắn với năm 1010; quốc hiệu Đại Việt được đặt dưới thời Lý vào năm 1054, không phải cùng thời điểm dời đô.",
+    "mocNam": 1010,
+    "thoiKy": "Thời Lý – Trần"
+  },
+  {
+    "id": "dai-viet-1054",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1054,
+    "thoiKy": "Thời Lý – Trần",
+    "thoiGian": "Năm 1054",
+    "tieuDe": "Đổi quốc hiệu thành Đại Việt",
+    "noiDung": "Năm",
+    "yNghia": "Quốc hiệu là một dấu mốc thể hiện quá trình phát triển và khẳng định bản sắc của quốc gia độc lập.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai đổi quốc hiệu thành Đại Việt?",
+        "luaChon": [
+          "Lý Thái Tổ",
+          "Lý Thánh Tông",
+          "Lý Nhân Tông"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Việc đổi quốc hiệu diễn ra dưới triều Lý Thánh Tông."
+      },
+      {
+        "cauHoi": "Thăng Long trở thành kinh đô năm nào?",
+        "luaChon": [
+          "968",
+          "1010",
+          "1054"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Năm 1010, Lý Công Uẩn dời đô từ Hoa Lư ra Đại La."
+      }
+    ],
+    "boiCanh": "Dưới triều Lý, quốc gia độc lập ngày càng được củng cố. Bộ máy nhà nước, kinh tế và văn hóa phát triển sau khi kinh đô được chuyển ra Thăng Long.",
+    "nguyenNhan": "Nhu cầu khẳng định vị thế quốc gia và phản ánh sự phát triển của nhà nước quân chủ là bối cảnh của việc đổi quốc hiệu.",
+    "dienBien": "Năm 1054, vua Lý Thánh Tông đổi quốc hiệu từ Đại Cồ Việt thành Đại Việt.\nTriều Lý tiếp tục kiện toàn bộ máy cai trị và mở rộng các hoạt động kinh tế, văn hóa.\nNăm 1070, Văn Miếu được xây dựng; năm 1075, khoa thi Nho học đầu tiên được tổ chức.",
+    "ketQua": "Tên nước Đại Việt được sử dụng trong một thời gian dài của lịch sử trung đại, dù có những giai đoạn quốc hiệu thay đổi.",
+    "yNghiaMoRong": "Quốc hiệu là một dấu mốc thể hiện quá trình phát triển và khẳng định bản sắc của quốc gia độc lập.",
+    "ghiNho": [
+      "1054: Đại Việt",
+      "Vua Lý Thánh Tông",
+      "Văn Miếu xây dựng năm 1070"
+    ],
+    "luuY": "Đừng nhầm năm 1054 (đổi quốc hiệu) với năm 1010 (dời đô ra Thăng Long)."
   },
   {
     "id": "chong-tong",
@@ -297,7 +439,53 @@
       "1076–1077: phòng tuyến Như Nguyệt",
       "Lý Thường Kiệt là nhân vật chỉ huy tiêu biểu"
     ],
-    "luuY": "Khi trình bày, cần phân biệt cuộc tiến công năm 1075 với giai đoạn phòng thủ chống quân Tống năm 1076–1077."
+    "luuY": "Khi trình bày, cần phân biệt cuộc tiến công năm 1075 với giai đoạn phòng thủ chống quân Tống năm 1076–1077.",
+    "mocNam": 1075,
+    "thoiKy": "Thời Lý – Trần"
+  },
+  {
+    "id": "nha-tran-1226",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1226,
+    "thoiKy": "Thời Lý – Trần",
+    "thoiGian": "Năm 1225–1226",
+    "tieuDe": "Nhà Trần thành lập",
+    "noiDung": "Cuố",
+    "yNghia": "Nhà Trần xây dựng được một triều đại có khả năng huy động sức mạnh toàn dân trong các cuộc kháng chiến chống Mông – Nguyên.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai là vị vua đầu tiên của nhà Trần?",
+        "luaChon": [
+          "Trần Thái Tông",
+          "Trần Nhân Tông",
+          "Trần Anh Tông"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Trần Cảnh lên ngôi, lấy miếu hiệu Trần Thái Tông."
+      },
+      {
+        "cauHoi": "Nhà Trần thay thế triều đại nào?",
+        "luaChon": [
+          "Nhà Đinh",
+          "Nhà Lý",
+          "Tiền Lê"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Nhà Trần tiếp nối nhà Lý."
+      }
+    ],
+    "boiCanh": "Cuối triều Lý, chính trị suy yếu và xã hội có nhiều biến động. Họ Trần ngày càng có ảnh hưởng lớn trong triều đình.",
+    "nguyenNhan": "Khủng hoảng cuối triều Lý và sự chuyển giao quyền lực trong hoàng tộc dẫn đến việc nhà Trần thay thế nhà Lý.",
+    "dienBien": "Cuối năm 1225, Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh.\nNăm 1226, triều Trần được xác lập, Trần Thái Tông trở thành vị vua đầu tiên.\nNhà Trần tổ chức lại bộ máy và xây dựng lực lượng quân sự, chuẩn bị cho những thử thách sau này.",
+    "ketQua": "Triều Trần thay thế triều Lý và cai trị Đại Việt từ thế kỉ XIII đến cuối thế kỉ XIV.",
+    "yNghiaMoRong": "Nhà Trần xây dựng được một triều đại có khả năng huy động sức mạnh toàn dân trong các cuộc kháng chiến chống Mông – Nguyên.",
+    "ghiNho": [
+      "1225–1226: chuyển giao triều đại",
+      "Trần Cảnh – Trần Thái Tông",
+      "Nhà Trần thay nhà Lý"
+    ],
+    "luuY": "Cần phân biệt thời điểm nhường ngôi cuối năm 1225 và năm 1226 khi triều Trần được xác lập trong cách ghi niên đại phổ biến."
   },
   {
     "id": "mong-nguyen",
@@ -347,7 +535,141 @@
       "Trần Quốc Tuấn (Trần Hưng Đạo)",
       "1288: chiến thắng Bạch Đằng"
     ],
-    "luuY": "Không gộp ba cuộc kháng chiến thành một trận đánh; mỗi lần xâm lược có bối cảnh và diễn biến riêng."
+    "luuY": "Không gộp ba cuộc kháng chiến thành một trận đánh; mỗi lần xâm lược có bối cảnh và diễn biến riêng.",
+    "mocNam": 1258,
+    "thoiKy": "Thời Lý – Trần"
+  },
+  {
+    "id": "bach-dang-1288",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1288,
+    "thoiKy": "Thời Lý – Trần",
+    "thoiGian": "Năm 1288",
+    "tieuDe": "Chiến thắng Bạch Đằng lần thứ ba",
+    "noiDung": "Quâ",
+    "yNghia": "Chiến thắng thể hiện nghệ thuật quân sự kết hợp địa hình, thủy triều, nghi binh và đánh vào hậu cần đối phương.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai chỉ huy quân Trần trong trận Bạch Đằng 1288?",
+        "luaChon": [
+          "Trần Hưng Đạo",
+          "Lê Hoàn",
+          "Lý Thường Kiệt"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Trần Quốc Tuấn, tức Trần Hưng Đạo, giữ vai trò tổng chỉ huy."
+      },
+      {
+        "cauHoi": "Yếu tố tự nhiên nào được quân Trần tận dụng?",
+        "luaChon": [
+          "Gió mùa",
+          "Thủy triều",
+          "Động đất"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Thủy triều giúp tạo thời cơ cho trận địa trên sông."
+      }
+    ],
+    "boiCanh": "Sau hai lần thất bại, nhà Nguyên tiếp tục huy động lực lượng xâm lược Đại Việt. Đạo quân xâm lược phụ thuộc nhiều vào tuyến vận tải và nguồn lương thực đường biển.",
+    "nguyenNhan": "Nhà Trần cần đánh bại cuộc xâm lược lần thứ ba và cắt đứt khả năng tiếp tế của đối phương.",
+    "dienBien": "Quân Trần tổ chức rút lui chiến lược, thực hiện kế sách làm suy yếu lực lượng và hậu cần của quân Nguyên.\nĐoàn thuyền lương của Trương Văn Hổ bị đánh chặn, khiến quân Nguyên gặp khó khăn nghiêm trọng.\nTrên sông Bạch Đằng, quân Trần do Trần Hưng Đạo chỉ huy bố trí trận địa cọc và lợi dụng thủy triều, đánh tan đoàn thuyền chiến của Ô Mã Nhi.",
+    "ketQua": "Cuộc xâm lược lần thứ ba thất bại; quân Nguyên rút khỏi Đại Việt.",
+    "yNghiaMoRong": "Chiến thắng thể hiện nghệ thuật quân sự kết hợp địa hình, thủy triều, nghi binh và đánh vào hậu cần đối phương.",
+    "ghiNho": [
+      "1288: Bạch Đằng",
+      "Trần Hưng Đạo",
+      "Đánh bại cuộc xâm lược Nguyên lần thứ ba"
+    ],
+    "luuY": "Đây là chiến thắng Bạch Đằng năm 1288, khác với trận Bạch Đằng năm 938 của Ngô Quyền."
+  },
+  {
+    "id": "ho-quy-ly-1400",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1400,
+    "thoiKy": "Thời Trần – Hồ",
+    "thoiGian": "Năm 1400",
+    "tieuDe": "Nhà Hồ thành lập và cải cách",
+    "noiDung": "Năm",
+    "yNghia": "Cải cách thời Hồ cho thấy nỗ lực đổi mới nhà nước nhưng cũng cho thấy cải cách cần sự đồng thuận xã hội và năng lực bảo vệ đất nước.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai thành lập nhà Hồ?",
+        "luaChon": [
+          "Hồ Quý Ly",
+          "Trần Nghệ Tông",
+          "Lê Lợi"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Hồ Quý Ly lập nhà Hồ năm 1400."
+      },
+      {
+        "cauHoi": "Quốc hiệu thời Hồ là gì?",
+        "luaChon": [
+          "Đại Việt",
+          "Đại Ngu",
+          "Đại Cồ Việt"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Đại Ngu là quốc hiệu được đặt dưới triều Hồ."
+      }
+    ],
+    "boiCanh": "Cuối thế kỉ XIV, nhà Trần suy yếu, khủng hoảng chính trị và xã hội diễn ra sâu sắc. Hồ Quý Ly nắm quyền và tiến hành nhiều thay đổi.",
+    "nguyenNhan": "Hồ Quý Ly cho rằng cần cải tổ bộ máy, tài chính, quân sự và xã hội để giải quyết khủng hoảng, đồng thời củng cố quyền lực.",
+    "dienBien": "Năm 1400, Hồ Quý Ly phế truất vua Trần, lập nhà Hồ và đổi quốc hiệu thành Đại Ngu.\nTriều Hồ thực hiện cải cách về tiền tệ, thuế khóa, ruộng đất, giáo dục và tổ chức quân đội.\nNhững cải cách diễn ra trong thời gian ngắn, gặp sự phản đối và chưa tạo được nền tảng xã hội vững chắc.",
+    "ketQua": "Nhà Hồ tồn tại trong thời gian ngắn; năm 1406–1407, quân Minh xâm lược và nhà Hồ thất bại.",
+    "yNghiaMoRong": "Cải cách thời Hồ cho thấy nỗ lực đổi mới nhà nước nhưng cũng cho thấy cải cách cần sự đồng thuận xã hội và năng lực bảo vệ đất nước.",
+    "ghiNho": [
+      "1400: nhà Hồ thành lập",
+      "Quốc hiệu Đại Ngu",
+      "Cải cách tiền tệ, ruộng đất, hành chính"
+    ],
+    "luuY": "Không nên chỉ đánh giá cải cách bằng ý định; cần xem cả cách thực hiện, sự ủng hộ xã hội và bối cảnh quân sự."
+  },
+  {
+    "id": "minh-xam-luoc-1407",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1407,
+    "thoiKy": "Thời Trần – Hồ",
+    "thoiGian": "Năm 1406–1407",
+    "tieuDe": "Nhà Minh xâm lược và đô hộ Đại Việt",
+    "noiDung": "Năm",
+    "yNghia": "Giai đoạn này giúp hiểu bối cảnh trực tiếp dẫn đến cuộc khởi nghĩa Lam Sơn đầu thế kỉ XV.",
+    "cauHoi": [
+      {
+        "cauHoi": "Nhà Hồ thất bại trước quân Minh vào năm nào?",
+        "luaChon": [
+          "1288",
+          "1407",
+          "1428"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Năm 1407, nhà Hồ thất bại và Đại Việt bị đặt dưới ách đô hộ."
+      },
+      {
+        "cauHoi": "Phong trào nào sau đó giành lại độc lập?",
+        "luaChon": [
+          "Tây Sơn",
+          "Lam Sơn",
+          "Đông Du"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Khởi nghĩa Lam Sơn phát triển thành cuộc đấu tranh giải phóng dân tộc."
+      }
+    ],
+    "boiCanh": "Sau khi nhà Hồ thành lập, nhà Minh lấy cớ can thiệp vào Đại Việt và đưa quân xâm lược. Nội bộ nhà Hồ chưa tạo được sự đoàn kết đủ rộng để kháng chiến hiệu quả.",
+    "nguyenNhan": "Sự can thiệp của nhà Minh cùng những hạn chế trong tổ chức phòng thủ và sự chia rẽ chính trị khiến Đại Việt rơi vào cuộc chiến bất lợi.",
+    "dienBien": "Năm 1406, quân Minh tiến đánh Đại Việt từ nhiều hướng.\nNăm 1407, nhà Hồ thất bại; cha con Hồ Quý Ly bị bắt.\nNhà Minh thiết lập bộ máy cai trị, tìm cách sáp nhập và đồng hóa Đại Việt.",
+    "ketQua": "Đại Việt mất quyền tự chủ trong một giai đoạn; các phong trào chống Minh tiếp tục phát triển, tiêu biểu là khởi nghĩa Lam Sơn.",
+    "yNghiaMoRong": "Giai đoạn này giúp hiểu bối cảnh trực tiếp dẫn đến cuộc khởi nghĩa Lam Sơn đầu thế kỉ XV.",
+    "ghiNho": [
+      "1406: quân Minh xâm lược",
+      "1407: nhà Hồ thất bại",
+      "Ách đô hộ nhà Minh"
+    ],
+    "luuY": "Cần phân biệt cuộc xâm lược của nhà Minh đầu thế kỉ XV với thời kỳ Bắc thuộc kéo dài từ trước năm 938."
   },
   {
     "id": "lam-son",
@@ -398,7 +720,185 @@
       "Lê Lợi – Nguyễn Trãi",
       "1427: thắng lợi; 1428: lập triều Lê sơ"
     ],
-    "luuY": "Bình Ngô đại cáo do Nguyễn Trãi soạn năm 1428, gắn với việc tuyên bố thắng lợi và khẳng định nền độc lập."
+    "luuY": "Bình Ngô đại cáo do Nguyễn Trãi soạn năm 1428, gắn với việc tuyên bố thắng lợi và khẳng định nền độc lập.",
+    "mocNam": 1418,
+    "thoiKy": "Thời Lê sơ"
+  },
+  {
+    "id": "le-so-1428",
+    "quocGia": "VN",
+    "lop": 7,
+    "mocNam": 1428,
+    "thoiKy": "Thời Lê sơ",
+    "thoiGian": "Năm 1428",
+    "tieuDe": "Lê Lợi lên ngôi, lập triều Lê sơ",
+    "noiDung": "Năm",
+    "yNghia": "Sự kiện đánh dấu kết quả chính trị của khởi nghĩa Lam Sơn và quá trình tái thiết quốc gia.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai lên ngôi năm 1428?",
+        "luaChon": [
+          "Lê Lợi",
+          "Nguyễn Trãi",
+          "Lê Thánh Tông"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Lê Lợi lên ngôi, mở đầu triều Lê sơ."
+      },
+      {
+        "cauHoi": "Ai soạn Bình Ngô đại cáo?",
+        "luaChon": [
+          "Nguyễn Du",
+          "Nguyễn Trãi",
+          "Lê Quý Đôn"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Nguyễn Trãi soạn tác phẩm gắn với thắng lợi Lam Sơn."
+      }
+    ],
+    "boiCanh": "Sau thắng lợi của khởi nghĩa Lam Sơn, đất nước cần khôi phục sản xuất, ổn định xã hội và xây dựng bộ máy cai trị sau nhiều năm chiến tranh.",
+    "nguyenNhan": "Thắng lợi năm 1427 mở ra điều kiện khôi phục nền độc lập và tổ chức lại quốc gia.",
+    "dienBien": "Năm 1428, Lê Lợi lên ngôi Hoàng đế, lấy niên hiệu Thuận Thiên, đặt nền móng triều Lê sơ.\nNguyễn Trãi soạn Bình Ngô đại cáo, tuyên bố thắng lợi và khẳng định nền độc lập.\nTriều đình từng bước khôi phục kinh tế, tổ chức hành chính và củng cố luật pháp.",
+    "ketQua": "Nhà Lê sơ được thành lập và mở ra giai đoạn phát triển mới của nhà nước Đại Việt.",
+    "yNghiaMoRong": "Sự kiện đánh dấu kết quả chính trị của khởi nghĩa Lam Sơn và quá trình tái thiết quốc gia.",
+    "ghiNho": [
+      "1428: Lê Lợi lên ngôi",
+      "Bình Ngô đại cáo – Nguyễn Trãi",
+      "Triều Lê sơ"
+    ],
+    "luuY": "Bình Ngô đại cáo được công bố năm 1428; cần đặt tác phẩm trong bối cảnh kết thúc kháng chiến chống Minh."
+  },
+  {
+    "id": "hong-duc-1470",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1470,
+    "thoiKy": "Thời Lê sơ",
+    "thoiGian": "Thế kỉ XV – thời Lê Thánh Tông",
+    "tieuDe": "Cải cách hành chính thời Lê Thánh Tông",
+    "noiDung": "Dướ",
+    "yNghia": "Cải cách cho thấy vai trò của thể chế, luật pháp và giáo dục trong quản trị quốc gia thời trung đại.",
+    "cauHoi": [
+      {
+        "cauHoi": "Vua gắn với cải cách hành chính lớn thời Lê sơ?",
+        "luaChon": [
+          "Lê Thánh Tông",
+          "Lê Chiêu Thống",
+          "Lê Lợi"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Lê Thánh Tông là vị vua tiêu biểu cho cải cách và củng cố nhà nước."
+      },
+      {
+        "cauHoi": "Tên gọi quen thuộc của bộ luật thời Lê sơ?",
+        "luaChon": [
+          "Hình thư",
+          "Quốc triều hình luật",
+          "Hoàng Việt luật lệ"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Quốc triều hình luật thường được gọi là luật Hồng Đức."
+      }
+    ],
+    "boiCanh": "Sau khi nhà Lê sơ được thành lập, triều đình từng bước củng cố quyền lực trung ương và hoàn thiện hệ thống quản lý lãnh thổ.",
+    "nguyenNhan": "Nhu cầu quản lý quốc gia thống nhất, hạn chế tình trạng cát cứ và tăng hiệu quả hành chính thúc đẩy cải cách.",
+    "dienBien": "Dưới thời Lê Thánh Tông, cả nước được tổ chức lại thành các đơn vị hành chính, trong đó có hệ thống 13 đạo thừa tuyên.\nBộ máy trung ương và địa phương được kiện toàn; luật pháp được chú trọng, tiêu biểu là Quốc triều hình luật.\nGiáo dục Nho học và khoa cử phát triển, góp phần tuyển chọn quan lại.",
+    "ketQua": "Nhà nước quân chủ tập quyền thời Lê sơ đạt mức hoàn chỉnh cao trong thế kỉ XV.",
+    "yNghiaMoRong": "Cải cách cho thấy vai trò của thể chế, luật pháp và giáo dục trong quản trị quốc gia thời trung đại.",
+    "ghiNho": [
+      "Lê Thánh Tông",
+      "13 đạo thừa tuyên",
+      "Quốc triều hình luật"
+    ],
+    "luuY": "Quốc triều hình luật thường được gọi là luật Hồng Đức; việc biên soạn và bổ sung diễn ra trong một quá trình, không phải một ngày duy nhất."
+  },
+  {
+    "id": "mac-dang-1527",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1527,
+    "thoiKy": "Thời Lê trung hưng",
+    "thoiGian": "Năm 1527",
+    "tieuDe": "Nhà Mạc thành lập",
+    "noiDung": "Năm",
+    "yNghia": "Sự kiện phản ánh khủng hoảng của chế độ phong kiến và tác động lâu dài của tranh chấp quyền lực.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai lập nhà Mạc năm 1527?",
+        "luaChon": [
+          "Mạc Đăng Dung",
+          "Nguyễn Hoàng",
+          "Trịnh Kiểm"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Mạc Đăng Dung lập triều Mạc."
+      },
+      {
+        "cauHoi": "Xung đột sau đó thường gọi là gì?",
+        "luaChon": [
+          "Trịnh – Nguyễn",
+          "Nam – Bắc triều",
+          "Tây Sơn"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Chiến tranh Nam – Bắc triều diễn ra giữa nhà Mạc và lực lượng Lê – Trịnh."
+      }
+    ],
+    "boiCanh": "Đầu thế kỉ XVI, triều Lê sơ suy yếu, các cuộc tranh chấp quyền lực diễn ra. Mạc Đăng Dung nổi lên và nắm quyền trong triều đình.",
+    "nguyenNhan": "Khủng hoảng chính trị kéo dài làm suy yếu triều Lê, tạo điều kiện cho Mạc Đăng Dung giành ngôi.",
+    "dienBien": "Năm 1527, Mạc Đăng Dung phế vua Lê, lập triều Mạc.\nMột bộ phận lực lượng trung thành với nhà Lê không chấp nhận sự thay đổi, dẫn tới chiến tranh Nam – Bắc triều.\nXung đột kéo dài nhiều thập kỉ, gây tổn thất và chia cắt chính trị.",
+    "ketQua": "Nhà Mạc kiểm soát miền Bắc trong khi lực lượng Lê – Trịnh hình thành ở phía Nam, tạo nên thời kỳ phân tranh.",
+    "yNghiaMoRong": "Sự kiện phản ánh khủng hoảng của chế độ phong kiến và tác động lâu dài của tranh chấp quyền lực.",
+    "ghiNho": [
+      "1527: Mạc Đăng Dung lập nhà Mạc",
+      "Nam – Bắc triều",
+      "Xung đột kéo dài nhiều thập kỉ"
+    ],
+    "luuY": "Không đồng nhất nhà Mạc với toàn bộ thời kỳ Trịnh – Nguyễn phân tranh; đây là những diễn biến và tương quan lực lượng khác nhau."
+  },
+  {
+    "id": "trinh-nguyen-1627",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1627,
+    "thoiKy": "Thời Lê trung hưng",
+    "thoiGian": "Từ năm 1627",
+    "tieuDe": "Xung đột Trịnh – Nguyễn và tình trạng chia cắt",
+    "noiDung": "Năm",
+    "yNghia": "Thời kỳ này cho thấy hậu quả của tranh chấp quyền lực kéo dài đối với thống nhất lãnh thổ và đời sống nhân dân.",
+    "cauHoi": [
+      {
+        "cauHoi": "Hai tập đoàn nào đối đầu trong chiến tranh Trịnh – Nguyễn?",
+        "luaChon": [
+          "Trịnh và Nguyễn",
+          "Lý và Trần",
+          "Mạc và Tây Sơn"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Chúa Trịnh ở Đàng Ngoài và chúa Nguyễn ở Đàng Trong đối đầu."
+      },
+      {
+        "cauHoi": "Sông nào thường được xem là ranh giới hai miền?",
+        "luaChon": [
+          "Sông Hồng",
+          "Sông Gianh",
+          "Sông Cửu Long"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Sông Gianh là ranh giới biểu tượng giữa Đàng Ngoài và Đàng Trong."
+      }
+    ],
+    "boiCanh": "Sau khi lực lượng Lê – Trịnh đánh bại nhà Mạc ở Thăng Long năm 1592, quyền lực thực tế tập trung vào chúa Trịnh ở Đàng Ngoài và chúa Nguyễn ở Đàng Trong.",
+    "nguyenNhan": "Mâu thuẫn quyền lực giữa hai tập đoàn họ Trịnh và họ Nguyễn ngày càng sâu sắc, dẫn tới chiến tranh kéo dài.",
+    "dienBien": "Năm 1627, chiến tranh Trịnh – Nguyễn bùng nổ trên quy mô lớn.\nHai bên nhiều lần giao tranh, xây dựng hệ thống phòng tuyến và duy trì chính quyền riêng ở hai vùng.\nTừ năm 1672, chiến sự lớn tạm ngừng; sông Gianh trở thành ranh giới phân chia Đàng Ngoài và Đàng Trong trong thời gian dài.",
+    "ketQua": "Đất nước bị chia cắt trên thực tế; hai vùng phát triển những thiết chế chính trị và kinh tế riêng.",
+    "yNghiaMoRong": "Thời kỳ này cho thấy hậu quả của tranh chấp quyền lực kéo dài đối với thống nhất lãnh thổ và đời sống nhân dân.",
+    "ghiNho": [
+      "Chúa Trịnh – Đàng Ngoài",
+      "Chúa Nguyễn – Đàng Trong",
+      "1672: chiến sự lớn tạm ngừng"
+    ],
+    "luuY": "Năm 1627 thường được dùng làm mốc mở đầu chiến tranh Trịnh – Nguyễn quy mô lớn; tình trạng chia cắt đã hình thành từ trước."
   },
   {
     "id": "tay-son",
@@ -448,7 +948,273 @@
       "1785: Rạch Gầm – Xoài Mút, chống Xiêm",
       "1789: Ngọc Hồi – Đống Đa, chống Thanh"
     ],
-    "luuY": "Cần phân biệt hai chiến thắng: Rạch Gầm – Xoài Mút năm 1785 chống quân Xiêm và Ngọc Hồi – Đống Đa năm 1789 chống quân Thanh."
+    "luuY": "Cần phân biệt hai chiến thắng: Rạch Gầm – Xoài Mút năm 1785 chống quân Xiêm và Ngọc Hồi – Đống Đa năm 1789 chống quân Thanh.",
+    "mocNam": 1771,
+    "thoiKy": "Thời Tây Sơn – Nguyễn"
+  },
+  {
+    "id": "tay-son-thang-long-1786",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1786,
+    "thoiKy": "Thời Tây Sơn – Nguyễn",
+    "thoiGian": "Năm 1786",
+    "tieuDe": "Tây Sơn tiến ra Bắc, lật đổ chính quyền họ Trịnh",
+    "noiDung": "Năm",
+    "yNghia": "Sự kiện là bước ngoặt trong quá trình phá bỏ các tập đoàn phong kiến cát cứ cuối thế kỉ XVIII.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai chỉ huy quân Tây Sơn tiến ra Bắc năm 1786?",
+        "luaChon": [
+          "Nguyễn Huệ",
+          "Nguyễn Nhạc",
+          "Nguyễn Ánh"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Nguyễn Huệ trực tiếp chỉ huy chiến dịch."
+      },
+      {
+        "cauHoi": "Chính quyền nào bị lật đổ?",
+        "luaChon": [
+          "Chúa Nguyễn",
+          "Chúa Trịnh",
+          "Nhà Mạc"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Chính quyền họ Trịnh ở Đàng Ngoài bị lật đổ."
+      }
+    ],
+    "boiCanh": "Cuối thế kỉ XVIII, chính quyền Lê – Trịnh ở Đàng Ngoài suy yếu, mâu thuẫn xã hội gia tăng. Phong trào Tây Sơn đã phát triển mạnh ở Đàng Trong.",
+    "nguyenNhan": "Mục tiêu mở rộng phong trào, chấm dứt chính quyền họ Trịnh và tạo điều kiện thống nhất đất nước thúc đẩy quân Tây Sơn tiến ra Bắc.",
+    "dienBien": "Năm 1786, quân Tây Sơn do Nguyễn Huệ chỉ huy tiến ra Bắc.\nQuân Trịnh nhanh chóng thất bại, chính quyền chúa Trịnh bị lật đổ.\nNguyễn Huệ gặp vua Lê và đưa quân trở về Nam; tình hình chính trị ở Bắc Hà tiếp tục biến động.",
+    "ketQua": "Chính quyền họ Trịnh bị lật đổ, nhưng tình hình thống nhất đất nước chưa được giải quyết ổn định.",
+    "yNghiaMoRong": "Sự kiện là bước ngoặt trong quá trình phá bỏ các tập đoàn phong kiến cát cứ cuối thế kỉ XVIII.",
+    "ghiNho": [
+      "1786: Nguyễn Huệ tiến ra Bắc",
+      "Lật đổ chính quyền họ Trịnh",
+      "Chưa tạo được thống nhất bền vững"
+    ],
+    "luuY": "Không nhầm sự kiện tiến ra Bắc năm 1786 với chiến thắng chống quân Thanh năm 1789."
+  },
+  {
+    "id": "nguyen-dynasty-1802",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1802,
+    "thoiKy": "Thời Tây Sơn – Nguyễn",
+    "thoiGian": "Năm 1802",
+    "tieuDe": "Gia Long lập triều Nguyễn",
+    "noiDung": "Năm",
+    "yNghia": "Việc thống nhất chính quyền sau thời kỳ phân tranh tạo ra một nhà nước tập quyền mới, nhưng những lựa chọn chính sách về sau cũng đặt ra nhiều thách thức.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai là vị vua đầu tiên của triều Nguyễn?",
+        "luaChon": [
+          "Gia Long",
+          "Minh Mạng",
+          "Tự Đức"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Nguyễn Ánh lên ngôi năm 1802 với niên hiệu Gia Long."
+      },
+      {
+        "cauHoi": "Kinh đô triều Nguyễn đặt ở đâu?",
+        "luaChon": [
+          "Thăng Long",
+          "Phú Xuân",
+          "Hoa Lư"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Phú Xuân, nay thuộc thành phố Huế, là kinh đô triều Nguyễn."
+      }
+    ],
+    "boiCanh": "Sau nhiều thập kỉ chiến tranh cuối thế kỉ XVIII, Nguyễn Ánh đánh bại triều Tây Sơn và kiểm soát phần lớn lãnh thổ.",
+    "nguyenNhan": "Quá trình chiến tranh giữa các lực lượng Tây Sơn và Nguyễn Ánh kết thúc bằng thắng lợi của Nguyễn Ánh, mở ra một triều đại mới.",
+    "dienBien": "Năm 1802, Nguyễn Ánh lên ngôi hoàng đế, lấy niên hiệu Gia Long, đặt quốc hiệu Việt Nam và đóng đô ở Phú Xuân.\nTriều Nguyễn tổ chức lại bộ máy cai trị trên phạm vi cả nước.\nĐầu thế kỉ XIX, nhà nước tăng cường quản lý lãnh thổ, luật pháp và hệ thống hành chính.",
+    "ketQua": "Triều Nguyễn được thành lập, mở đầu thời kỳ quân chủ cuối cùng trong lịch sử Việt Nam.",
+    "yNghiaMoRong": "Việc thống nhất chính quyền sau thời kỳ phân tranh tạo ra một nhà nước tập quyền mới, nhưng những lựa chọn chính sách về sau cũng đặt ra nhiều thách thức.",
+    "ghiNho": [
+      "1802: Gia Long lên ngôi",
+      "Kinh đô Phú Xuân (Huế)",
+      "Triều Nguyễn"
+    ],
+    "luuY": "Quốc hiệu Việt Nam được sử dụng từ năm 1804 theo một số mốc tư liệu; cần tránh gộp mọi quyết định quốc hiệu vào ngày lên ngôi năm 1802."
+  },
+  {
+    "id": "phap-xam-luoc-1858",
+    "quocGia": "VN",
+    "lop": 8,
+    "mocNam": 1858,
+    "thoiKy": "Thời cận đại",
+    "thoiGian": "Năm 1858",
+    "tieuDe": "Liên quân Pháp – Tây Ban Nha nổ súng xâm lược",
+    "noiDung": "Ngà",
+    "yNghia": "Sự kiện mở đầu quá trình mất dần chủ quyền của triều Nguyễn và phong trào kháng chiến chống Pháp kéo dài.",
+    "cauHoi": [
+      {
+        "cauHoi": "Liên quân Pháp – Tây Ban Nha tấn công nơi nào năm 1858?",
+        "luaChon": [
+          "Đà Nẵng",
+          "Hà Nội",
+          "Huế"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Cuộc tấn công mở đầu tại bán đảo Sơn Trà, Đà Nẵng."
+      },
+      {
+        "cauHoi": "Năm nào Pháp đánh Gia Định?",
+        "luaChon": [
+          "1858",
+          "1859",
+          "1884"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Pháp chuyển hướng tiến công Gia Định năm 1859."
+      }
+    ],
+    "boiCanh": "Giữa thế kỉ XIX, triều Nguyễn đối mặt với sức ép từ các cường quốc phương Tây. Pháp đẩy mạnh hoạt động quân sự nhằm mở rộng ảnh hưởng và thuộc địa.",
+    "nguyenNhan": "Tham vọng thuộc địa của Pháp, cùng các tính toán chiến lược ở Đông Á, dẫn tới cuộc tấn công vào Việt Nam.",
+    "dienBien": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng tấn công Đà Nẵng.\nQuân dân Việt Nam kháng cự, khiến kế hoạch đánh nhanh chiếm nhanh của Pháp không đạt mục tiêu ban đầu.\nPháp chuyển hướng tiến công vào Gia Định năm 1859, mở rộng chiến tranh xâm lược.",
+    "ketQua": "Cuộc xâm lược bắt đầu, mở ra thời kỳ Việt Nam phải đối mặt với quá trình chinh phục và áp đặt ách thuộc địa của Pháp.",
+    "yNghiaMoRong": "Sự kiện mở đầu quá trình mất dần chủ quyền của triều Nguyễn và phong trào kháng chiến chống Pháp kéo dài.",
+    "ghiNho": [
+      "1/9/1858: Đà Nẵng",
+      "Liên quân Pháp – Tây Ban Nha",
+      "1859: Pháp đánh Gia Định"
+    ],
+    "luuY": "Không mô tả cuộc xâm lược như một sự kiện kết thúc ngay năm 1858; quá trình chinh phục diễn ra qua nhiều giai đoạn."
+  },
+  {
+    "id": "hiep-uoc-patenotre-1884",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1884,
+    "thoiKy": "Thời cận đại",
+    "thoiGian": "Năm 1883–1884",
+    "tieuDe": "Triều Nguyễn ký các hiệp ước với Pháp",
+    "noiDung": "Năm",
+    "yNghia": "Các hiệp ước đánh dấu bước ngoặt lớn trong việc mất chủ quyền của triều Nguyễn và mở rộng bộ máy cai trị thuộc địa.",
+    "cauHoi": [
+      {
+        "cauHoi": "Hiệp ước Patenôtre được ký năm nào?",
+        "luaChon": [
+          "1858",
+          "1884",
+          "1945"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Hiệp ước Patenôtre được ký năm 1884."
+      },
+      {
+        "cauHoi": "Phong trào Cần Vương bắt đầu năm nào?",
+        "luaChon": [
+          "1885",
+          "1930",
+          "1941"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Phong trào Cần Vương bùng nổ sau biến cố kinh thành Huế năm 1885."
+      }
+    ],
+    "boiCanh": "Sau khi Pháp mở rộng chiến tranh, triều Nguyễn suy yếu và phải đối diện với sức ép quân sự, ngoại giao ngày càng lớn.",
+    "nguyenNhan": "Các thất bại quân sự và sức ép của Pháp buộc triều đình Nguyễn ký những hiệp ước bất bình đẳng.",
+    "dienBien": "Năm 1883, triều Nguyễn ký Hiệp ước Harmand.\nNăm 1884, Hiệp ước Patenôtre được ký, xác lập chế độ bảo hộ của Pháp trên phần lớn lãnh thổ Việt Nam.\nPhong trào chống Pháp tiếp tục diễn ra, trong đó có phong trào Cần Vương từ năm 1885.",
+    "ketQua": "Việt Nam bị đặt dưới chế độ thuộc địa – bảo hộ của Pháp, dù hình thức cai trị ở Bắc Kỳ, Trung Kỳ và Nam Kỳ khác nhau.",
+    "yNghiaMoRong": "Các hiệp ước đánh dấu bước ngoặt lớn trong việc mất chủ quyền của triều Nguyễn và mở rộng bộ máy cai trị thuộc địa.",
+    "ghiNho": [
+      "1883: Hiệp ước Harmand",
+      "1884: Hiệp ước Patenôtre",
+      "1885: phong trào Cần Vương"
+    ],
+    "luuY": "Cần phân biệt hiệp ước năm 1884 với cuộc tấn công Đà Nẵng năm 1858 và phong trào Cần Vương năm 1885."
+  },
+  {
+    "id": "dang-cong-san-1930",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1930,
+    "thoiKy": "Thời cận đại",
+    "thoiGian": "Ngày 3/2/1930",
+    "tieuDe": "Đảng Cộng sản Việt Nam thành lập",
+    "noiDung": "Đầu",
+    "yNghia": "Sự kiện tạo ra tổ chức lãnh đạo thống nhất cho phong trào cách mạng, có ảnh hưởng sâu rộng đến tiến trình lịch sử Việt Nam thế kỉ XX.",
+    "cauHoi": [
+      {
+        "cauHoi": "Ai chủ trì hội nghị hợp nhất đầu năm 1930?",
+        "luaChon": [
+          "Nguyễn Ái Quốc",
+          "Phan Bội Châu",
+          "Trần Phú"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản."
+      },
+      {
+        "cauHoi": "Sự kiện diễn ra ngày nào?",
+        "luaChon": [
+          "3/2/1930",
+          "19/8/1945",
+          "2/9/1945"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Ngày 3/2/1930 được xác định là ngày thành lập Đảng."
+      }
+    ],
+    "boiCanh": "Đầu thế kỉ XX, phong trào yêu nước Việt Nam phát triển theo nhiều khuynh hướng. Các tổ chức cộng sản ra đời năm 1929, đặt ra yêu cầu thống nhất về tổ chức và đường lối.",
+    "nguyenNhan": "Sự phát triển của phong trào công nhân và phong trào yêu nước, cùng nhu cầu có một tổ chức lãnh đạo thống nhất, dẫn tới hội nghị hợp nhất các tổ chức cộng sản.",
+    "dienBien": "Đầu năm 1930, Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản tại Cửu Long, Hương Cảng.\nNgày 3/2/1930, Đảng Cộng sản Việt Nam được thành lập.\nHội nghị thông qua những văn kiện chính trị quan trọng, xác định phương hướng cách mạng.",
+    "ketQua": "Một tổ chức chính trị thống nhất ra đời, mở đầu giai đoạn mới trong lịch sử phong trào cách mạng Việt Nam.",
+    "yNghiaMoRong": "Sự kiện tạo ra tổ chức lãnh đạo thống nhất cho phong trào cách mạng, có ảnh hưởng sâu rộng đến tiến trình lịch sử Việt Nam thế kỉ XX.",
+    "ghiNho": [
+      "3/2/1930",
+      "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất",
+      "Hội nghị tại Cửu Long, Hương Cảng"
+    ],
+    "luuY": "Ngày thành lập được kỷ niệm là 3/2/1930; cần phân biệt với sự ra đời của các tổ chức cộng sản riêng rẽ trong năm 1929."
+  },
+  {
+    "id": "viet-minh-1941",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1941,
+    "thoiKy": "Cách mạng và kháng chiến",
+    "thoiGian": "Tháng 5/1941",
+    "tieuDe": "Mặt trận Việt Minh thành lập",
+    "noiDung": "Thá",
+    "yNghia": "Sự kiện cho thấy vai trò của việc xác định đúng nhiệm vụ chiến lược và xây dựng khối đoàn kết dân tộc trong hoàn cảnh lịch sử cụ thể.",
+    "cauHoi": [
+      {
+        "cauHoi": "Mặt trận Việt Minh được thành lập năm nào?",
+        "luaChon": [
+          "1930",
+          "1941",
+          "1945"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Mặt trận Việt Minh ra đời tháng 5/1941."
+      },
+      {
+        "cauHoi": "Hội nghị Trung ương 8 diễn ra ở đâu?",
+        "luaChon": [
+          "Pác Bó",
+          "Tân Trào",
+          "Ba Đình"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Hội nghị họp tại Pác Bó, Cao Bằng."
+      }
+    ],
+    "boiCanh": "Chiến tranh thế giới thứ hai làm thay đổi tình hình Đông Dương. Nhật vào Đông Dương, trong khi phong trào cách mạng trong nước cần tập hợp lực lượng rộng rãi.",
+    "nguyenNhan": "Yêu cầu đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và đoàn kết các tầng lớp nhân dân thúc đẩy việc thành lập mặt trận dân tộc thống nhất.",
+    "dienBien": "Tháng 5/1941, Hội nghị Trung ương lần thứ tám họp tại Pác Bó, Cao Bằng.\nHội nghị xác định giải phóng dân tộc là nhiệm vụ cấp thiết và chủ trương thành lập Mặt trận Việt Minh.\nViệt Minh xây dựng lực lượng chính trị, phát triển căn cứ và chuẩn bị cho tổng khởi nghĩa.",
+    "ketQua": "Mặt trận Việt Minh trở thành lực lượng tập hợp rộng rãi, góp phần chuẩn bị cho Cách mạng tháng Tám 1945.",
+    "yNghiaMoRong": "Sự kiện cho thấy vai trò của việc xác định đúng nhiệm vụ chiến lược và xây dựng khối đoàn kết dân tộc trong hoàn cảnh lịch sử cụ thể.",
+    "ghiNho": [
+      "5/1941: Hội nghị Trung ương 8",
+      "Pác Bó – Cao Bằng",
+      "Mặt trận Việt Minh"
+    ],
+    "luuY": "Không đồng nhất ngày thành lập Mặt trận Việt Minh với ngày thành lập Đảng Cộng sản Việt Nam."
   },
   {
     "id": "cm-thang-tam",
@@ -498,7 +1264,53 @@
       "23/8: Huế; 25/8: Sài Gòn",
       "2/9/1945: Tuyên ngôn Độc lập"
     ],
-    "luuY": "Phân biệt ngày giành chính quyền ở từng đô thị với ngày 2/9/1945 – ngày Chủ tịch Hồ Chí Minh công bố Tuyên ngôn Độc lập."
+    "luuY": "Phân biệt ngày giành chính quyền ở từng đô thị với ngày 2/9/1945 – ngày Chủ tịch Hồ Chí Minh công bố Tuyên ngôn Độc lập.",
+    "mocNam": 1945,
+    "thoiKy": "Cách mạng và kháng chiến"
+  },
+  {
+    "id": "toan-quoc-khang-chien-1946",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1946,
+    "thoiKy": "Cách mạng và kháng chiến",
+    "thoiGian": "Ngày 19/12/1946",
+    "tieuDe": "Toàn quốc kháng chiến chống Pháp",
+    "noiDung": "Ngà",
+    "yNghia": "Sự kiện mở đầu cuộc kháng chiến toàn quốc, thể hiện quyết tâm bảo vệ nền độc lập vừa giành được.",
+    "cauHoi": [
+      {
+        "cauHoi": "Toàn quốc kháng chiến bùng nổ ngày nào?",
+        "luaChon": [
+          "19/12/1946",
+          "2/9/1945",
+          "7/5/1954"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Ngày 19/12/1946 đánh dấu toàn quốc kháng chiến."
+      },
+      {
+        "cauHoi": "Cuộc kháng chiến chống Pháp kết thúc thắng lợi năm nào?",
+        "luaChon": [
+          "1946",
+          "1954",
+          "1975"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Chiến thắng Điện Biên Phủ và Hiệp định Genève năm 1954 kết thúc chiến tranh."
+      }
+    ],
+    "boiCanh": "Sau Cách mạng tháng Tám, nước Việt Nam Dân chủ Cộng hòa đối mặt với nhiều khó khăn và nguy cơ chiến tranh. Các cuộc đàm phán với Pháp không ngăn được xung đột lan rộng.",
+    "nguyenNhan": "Trước việc thực dân Pháp mở rộng chiến tranh và tình hình ở Hà Nội trở nên căng thẳng, chính quyền Việt Nam quyết định phát động kháng chiến trên phạm vi cả nước.",
+    "dienBien": "Ngày 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến.\nQuân dân Hà Nội và nhiều địa phương chiến đấu, mở đầu cuộc kháng chiến lâu dài.\nCác cơ quan, lực lượng và một bộ phận nhân dân rút khỏi đô thị để xây dựng căn cứ và tổ chức kháng chiến.",
+    "ketQua": "Cuộc kháng chiến toàn quốc chống Pháp bùng nổ, kéo dài đến thắng lợi năm 1954.",
+    "yNghiaMoRong": "Sự kiện mở đầu cuộc kháng chiến toàn quốc, thể hiện quyết tâm bảo vệ nền độc lập vừa giành được.",
+    "ghiNho": [
+      "19/12/1946",
+      "Lời kêu gọi Toàn quốc kháng chiến",
+      "Kháng chiến lâu dài"
+    ],
+    "luuY": "Cần phân biệt ngày 19/12/1946 với ngày 23/9/1945, thời điểm kháng chiến chống Pháp bắt đầu ở Nam Bộ."
   },
   {
     "id": "dien-bien-phu",
@@ -548,7 +1360,53 @@
       "Võ Nguyên Giáp – Tư lệnh chiến dịch",
       "Phương châm: đánh chắc, tiến chắc"
     ],
-    "luuY": "Ngày 7/5 là ngày chiến dịch toàn thắng; Hiệp định Genève được ký vào tháng 7/1954, không phải cùng ngày."
+    "luuY": "Ngày 7/5 là ngày chiến dịch toàn thắng; Hiệp định Genève được ký vào tháng 7/1954, không phải cùng ngày.",
+    "mocNam": 1954,
+    "thoiKy": "Cách mạng và kháng chiến"
+  },
+  {
+    "id": "hiep-dinh-paris-1973",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1973,
+    "thoiKy": "Cách mạng và kháng chiến",
+    "thoiGian": "Ngày 27/1/1973",
+    "tieuDe": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam",
+    "noiDung": "Ngà",
+    "yNghia": "Sự kiện cho thấy vai trò của đấu tranh ngoại giao kết hợp với đấu tranh chính trị và quân sự.",
+    "cauHoi": [
+      {
+        "cauHoi": "Hiệp định Paris được ký ngày nào?",
+        "luaChon": [
+          "27/1/1973",
+          "30/4/1975",
+          "21/7/1954"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Hiệp định được ký ngày 27/1/1973."
+      },
+      {
+        "cauHoi": "Chiến tranh kết thúc vào năm nào?",
+        "luaChon": [
+          "1973",
+          "1975",
+          "1976"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Chiến tranh kết thúc năm 1975; thống nhất nhà nước hoàn tất năm 1976."
+      }
+    ],
+    "boiCanh": "Sau nhiều năm chiến tranh và đàm phán kéo dài, các bên tham gia hội nghị Paris tìm kiếm giải pháp chính trị cho cuộc chiến ở Việt Nam.",
+    "nguyenNhan": "Sức ép quân sự, chính trị và phong trào phản đối chiến tranh cùng quá trình đàm phán tạo điều kiện cho việc ký kết hiệp định.",
+    "dienBien": "Ngày 27/1/1973, Hiệp định Paris được ký kết.\nHiệp định quy định Hoa Kỳ và các nước tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam; quân Mỹ và đồng minh rút khỏi miền Nam theo các điều khoản.\nSau hiệp định, chiến tranh ở miền Nam vẫn tiếp diễn giữa các lực lượng Việt Nam.",
+    "ketQua": "Hiệp định tạo ra thay đổi lớn về tương quan lực lượng và là bước quan trọng trước khi chiến tranh kết thúc năm 1975.",
+    "yNghiaMoRong": "Sự kiện cho thấy vai trò của đấu tranh ngoại giao kết hợp với đấu tranh chính trị và quân sự.",
+    "ghiNho": [
+      "27/1/1973",
+      "Ký tại Paris",
+      "Quân Mỹ rút theo hiệp định"
+    ],
+    "luuY": "Không nhầm việc ký Hiệp định Paris năm 1973 với việc kết thúc chiến tranh ngày 30/4/1975."
   },
   {
     "id": "1975",
@@ -598,6 +1456,52 @@
       "Tháng 3/1975: Huế – Đà Nẵng",
       "30/4/1975: Chiến dịch Hồ Chí Minh toàn thắng; 1976: thống nhất nhà nước"
     ],
-    "luuY": "Cần phân biệt mốc kết thúc chiến tranh 30/4/1975 với mốc thống nhất đất nước về mặt nhà nước năm 1976."
+    "luuY": "Cần phân biệt mốc kết thúc chiến tranh 30/4/1975 với mốc thống nhất đất nước về mặt nhà nước năm 1976.",
+    "mocNam": 1975,
+    "thoiKy": "Việt Nam hiện đại"
+  },
+  {
+    "id": "thong-nhat-nha-nuoc-1976",
+    "quocGia": "VN",
+    "lop": 9,
+    "mocNam": 1976,
+    "thoiKy": "Việt Nam hiện đại",
+    "thoiGian": "Ngày 2/7/1976",
+    "tieuDe": "Thống nhất đất nước về mặt nhà nước",
+    "noiDung": "Ngà",
+    "yNghia": "Sự kiện hoàn tất một bước quan trọng của quá trình thống nhất đất nước sau chiến tranh và mở ra thời kỳ xây dựng, phát triển trong hòa bình.",
+    "cauHoi": [
+      {
+        "cauHoi": "Tên nước Cộng hòa xã hội chủ nghĩa Việt Nam được quyết định năm nào?",
+        "luaChon": [
+          "1975",
+          "1976",
+          "1986"
+        ],
+        "dapAn": 1,
+        "giaiThich": "Quốc hội khóa VI quyết định tên nước năm 1976."
+      },
+      {
+        "cauHoi": "Tổng tuyển cử bầu Quốc hội chung diễn ra ngày nào?",
+        "luaChon": [
+          "25/4/1976",
+          "2/9/1945",
+          "30/4/1975"
+        ],
+        "dapAn": 0,
+        "giaiThich": "Cuộc tổng tuyển cử diễn ra ngày 25/4/1976."
+      }
+    ],
+    "boiCanh": "Sau thắng lợi năm 1975, đất nước thống nhất về lãnh thổ nhưng cần hoàn thành việc thống nhất các thiết chế nhà nước trên phạm vi cả nước.",
+    "nguyenNhan": "Yêu cầu tổ chức một nhà nước chung, thống nhất hệ thống chính trị và quản lý quốc gia sau chiến tranh dẫn tới cuộc tổng tuyển cử và kỳ họp Quốc hội chung.",
+    "dienBien": "Ngày 25/4/1976, cử tri cả nước tham gia tổng tuyển cử bầu Quốc hội chung.\nKỳ họp thứ nhất Quốc hội khóa VI quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, Quốc kỳ, Quốc huy, Quốc ca và các thiết chế trung ương.\nNgày 2/7/1976 thường được ghi nhận là mốc thống nhất về mặt nhà nước.",
+    "ketQua": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được xác lập trên phạm vi cả nước.",
+    "yNghiaMoRong": "Sự kiện hoàn tất một bước quan trọng của quá trình thống nhất đất nước sau chiến tranh và mở ra thời kỳ xây dựng, phát triển trong hòa bình.",
+    "ghiNho": [
+      "25/4/1976: tổng tuyển cử",
+      "2/7/1976: tên nước mới",
+      "Quốc hội khóa VI"
+    ],
+    "luuY": "Phân biệt thống nhất về lãnh thổ sau 30/4/1975 với thống nhất về mặt nhà nước năm 1976."
   }
 ]
